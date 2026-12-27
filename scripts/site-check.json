@@ -1,7 +1,8 @@
 {
   "search": {
     "ch-01-sound-music-and-simple-harmonic-motion": true,
-    "appendix-teaching-guide": false
+    "appendix-teaching-guide": false,
+    "sources": false
   },
   "staticDirs": [
     "animations",

@@ -239,6 +239,8 @@ project:
     - file: back/appendix-laboratory.md
     - file: back/appendix-final-project.md
     - file: back/glossary.md
+    - file: SOURCES.md
+      searchable: false
 site:
   template: book-theme
   title: Physics of Music
@@ -246,7 +248,7 @@ site:
     - title: Book catalogue
       url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/physicsOfMusic/blob/main/SOURCES.md
+      url: /sources
   actions:
     - title: GitHub
       url: https://github.com/QuadriviumPress/physicsOfMusic
@@ -258,7 +260,6 @@ site:
     logo_dark: images/logo-dark.svg
     logo_alt: Physics of Music standing-wave mark
     logo_text: Physics of Music
-    logo_url: /
     # Single-author book: the per-page byline is noise.
     hide_authors: true
     # Chapters number ## reading sections (N.1, N.2, ...); depth 2 keeps the
