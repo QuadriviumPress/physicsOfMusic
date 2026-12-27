@@ -20,6 +20,12 @@ exports:
     chapter: 4
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-04-summary) · [Check your understanding](#review-04-check) · [Conceptual questions](#review-04-questions) · [Problems](#review-04-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -374,6 +380,7 @@ A resonator is also a **filter**. It responds strongly to the frequencies near i
 
 That view, a source with a spectrum, passed through a filter with a shape, is the single most useful model in the rest of this book. It is the model of the singing voice ([Chapter 13](#ch-the-singing-voice)), of the vowel, of subtractive synthesis ([Chapter 15](#ch-electronic-and-recorded-sound)), and of why a violin sounds like a violin whatever note it plays.
 
+(review-04-summary)=
 ## Summary
 
 - **Free vibration** happens at an object's natural frequency; **driven vibration** happens at the driving frequency. What the natural frequency controls is not the frequency of the response but its size.
@@ -386,6 +393,7 @@ That view, a source with a spectrum, passed through a filter with a shape, is th
 - **A Helmholtz resonator** is a plug of air on a spring of air, with a single resonance at $f_0 = (v/2\pi)\sqrt{A/VL_{\text{eff}}}$. It is a bottle, a guitar's air mode, and a loudspeaker's bass port.
 - **A resonator is both an amplifier and a filter**: it speeds energy out into the air, and it reshapes the spectrum passing through it. Source-plus-filter is the model used for the rest of the book.
 
+(review-04-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity. The set mixes multiple response, true/false, drag-the-words, fill-in-the-blank, and mark-the-words formats.
@@ -401,6 +409,7 @@ Five short, auto-graded questions cycle within one compact activity. The set mix
 5. **Mark the words.** Identify the two functions of a resonator in this sentence: “A resonator transfers energy efficiently to the air and filters the source spectrum; it does not create energy.”
 :::
 
+(review-04-questions)=
 ## Conceptual Questions
 
 1. A driven oscillator settles into oscillating at the driving frequency rather than its own. Explain what role its natural frequency then plays.
@@ -419,6 +428,7 @@ Five short, auto-graded questions cycle within one compact activity. The set mix
 
 8. In a violin, the string sets the pitch and the body responds. In a clarinet, the air column tells the reed what pitch to sound. Explain why this difference makes the two instruments require different kinds of analysis.
 
+(review-04-problems)=
 ## Problems
 
 :::{exercise}

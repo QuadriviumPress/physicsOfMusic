@@ -20,6 +20,12 @@ exports:
     chapter: 3
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-03-summary) · [Check your understanding](#review-03-check) · [Conceptual questions](#review-03-questions) · [Problems](#review-03-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -378,6 +384,7 @@ For a narrow pipe this is negligible. For a wide one it is not: a pipe $30$ cm l
 A stopped organ pipe sounds middle C, $262$ Hz, at $20$ °C. Without a calculator, say roughly how long it is. (Use $v \approx 343$ m/s, and remember which formula applies.)
 :::
 
+(review-03-summary)=
 ## Summary
 
 - **Superposition**: where waves overlap, displacements add, and the waves emerge unchanged. This holds because the wave equation is linear, and it fails at extreme amplitudes, audibly so in a loud brass instrument and in a struck cymbal.
@@ -390,6 +397,7 @@ A stopped organ pipe sounds middle C, $262$ Hz, at $20$ °C. Without a calculato
 - **An open pipe gives $f_n = nv/2L$ with all harmonics; a stopped pipe gives $f_n = nv/4L$ with odd harmonics only.** A stopped pipe sounds an octave lower than an open pipe of the same length and sounds hollow, because every even partial is missing.
 - **The effective length of a pipe exceeds its physical length** by about $0.6r$ per open end, which matters for wide tubes.
 
+(review-03-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity. The set mixes multiple choice, true/false, drag-the-words, fill-in-the-blank, and mark-the-words formats, and opens by counting nodes on a figure.
@@ -405,6 +413,7 @@ Five short, auto-graded questions cycle within one compact activity. The set mix
 5. **Mark the words.** Identify the two changes that raise a string’s fundamental frequency: “Shortening the string and tightening it both raise the pitch, while loosening it or fitting a heavier string lowers it.”
 :::
 
+(review-03-questions)=
 ## Conceptual Questions
 
 1. Two pulses of opposite sign meet on a string and momentarily cancel completely, leaving the string straight. Explain where the energy is at that instant.
@@ -423,6 +432,7 @@ Five short, auto-graded questions cycle within one compact activity. The set mix
 
 8. The end correction for an open pipe is roughly $0.6r$. Explain why this makes the correction important for an organ's largest pipes and negligible for a piccolo, even though the *fractional* pitch error is what matters.
 
+(review-03-problems)=
 ## Problems
 
 :::{exercise}

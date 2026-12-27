@@ -20,6 +20,12 @@ exports:
     chapter: 2
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-02-summary) · [Check your understanding](#review-02-check) · [Conceptual questions](#review-02-questions) · [Problems](#review-02-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -374,6 +380,7 @@ A final observation that ties the section to music. A string player's **vibrato*
 
 Two reasons. The vibrato's excursion is small, a few tens of cents rather than a few hundred, and it is *periodic*: it returns, several times a second, to the note it started from. The ear tracks the average and hears a single pitch with a shimmer on it. The siren's shift is large and monotonic, it goes down and stays down, so the ear has no average to settle on and hears the change itself. [Chapter 8](#ch-pitch-and-consonance) takes up the question of what the auditory system does with a frequency that is moving.
 
+(review-02-summary)=
 ## Summary
 
 - **A wave carries a disturbance, not matter.** Its speed is set by the medium, through $v = \sqrt{\text{stiffness}/\text{density}}$, and not by the source, the frequency, or the amplitude.
@@ -386,6 +393,7 @@ Two reasons. The vibrato's excursion is small, a few tens of cents rather than a
 - **Acoustic impedance governs how much sound crosses a boundary.** The mismatch between solids and air is huge, so a bare string radiates almost nothing; soundboards, bells, and the middle ear all exist to bridge that gap.
 - **The Doppler effect** shifts the frequency of a moving source to $f' = f v/(v \mp v_s)$, by bunching or stretching the wavefronts. A moving listener gives a different formula, because the physics is different.
 
+(review-02-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity. The set mixes multiple response, true/false, drag-the-words, fill-in-the-blank, and mark-the-words formats, and one question reads its answer off the speed-of-sound chart.
@@ -401,6 +409,7 @@ Five short, auto-graded questions cycle within one compact activity. The set mix
 5. **Mark the words.** Identify the two properties of the medium that set a wave’s speed: “Wave speed is fixed by the medium’s stiffness and its density; the frequency, the amplitude, and the motion of the source all leave it unchanged.”
 :::
 
+(review-02-questions)=
 ## Conceptual Questions
 
 1. A trumpeter thirty meters away plays a note. Explain why you hear it a tenth of a second later even though no air travels from the trumpet to your ear.
@@ -419,6 +428,7 @@ Five short, auto-graded questions cycle within one compact activity. The set mix
 
 8. A police car passes you at constant speed with its siren on. Sketch the pitch you hear against time, and explain why the steepest part of the curve occurs at the moment the car is closest, rather than before or after.
 
+(review-02-problems)=
 ## Problems
 
 :::{exercise}

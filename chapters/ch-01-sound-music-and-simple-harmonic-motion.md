@@ -20,6 +20,12 @@ exports:
     chapter: 1
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-01-summary) · [Check your understanding](#review-01-check) · [Conceptual questions](#review-01-questions) · [Problems](#review-01-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -372,6 +378,7 @@ The answer has three parts, and each is developed later in the book.
 
 Simple harmonic motion is not an approximation the book will later outgrow. It is the alphabet.
 
+(review-01-summary)=
 ## Summary
 
 - **Sound is a longitudinal disturbance in a medium**, not a substance in transit. The medium moves back and forth along the direction of travel and stays where it was; only the disturbance goes anywhere. No medium, no sound, light crosses a vacuum and sound does not.
@@ -383,6 +390,7 @@ Simple harmonic motion is not an approximation the book will later outgrow. It i
 - **Energy goes as the square of the amplitude**, $E = \frac12 kA^2$. The enormous dynamic range this produces is why loudness is measured logarithmically ([Chapter 7](#ch-loudness)).
 - **Damping makes amplitude decay exponentially**, $A(t) = A_0e^{-t/\tau}$. Radiating sound is a loss of energy from the vibration, so loudness and sustain trade against each other: a design decision every instrument maker has to make.
 
+(review-01-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity. The set mixes multiple choice, true/false, drag-the-words, fill-in-the-blank, and mark-the-words formats, and opens on the anatomy of a sinusoid.
@@ -398,6 +406,7 @@ Five short, auto-graded questions cycle within one compact activity. The set mix
 5. **Mark the words.** Identify the three numbers that specify a simple harmonic motion: “A sinusoid is fixed by its amplitude, its frequency, and its phase; loudness, pitch, and timbre are the perceptions those give rise to.”
 :::
 
+(review-01-questions)=
 ## Conceptual Questions
 
 1. An alarm clock ringing inside a bell jar goes silent as the air is pumped out, but the hammer can still be seen striking the bell. Explain what has stopped and what has not.
@@ -416,6 +425,7 @@ Five short, auto-graded questions cycle within one compact activity. The set mix
 
 8. Explain, in terms of where the vibrational energy goes, why an electric guitar unplugged is both quieter and longer-sustaining than an acoustic guitar.
 
+(review-01-problems)=
 ## Problems
 
 :::{exercise}

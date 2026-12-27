@@ -20,6 +20,12 @@ exports:
     chapter: 8
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-08-summary) · [Check your understanding](#review-08-check) · [Conceptual questions](#review-08-questions) · [Problems](#review-08-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -352,6 +358,7 @@ The honest position is that the roughness model explains the *sensory* component
 [](#ch-scales-and-tuning) takes the ratios this chapter has justified and asks what happens when you try to build a scale out of them. The answer, that it cannot be done exactly, is the oldest unsolved problem in music.
 :::
 
+(review-08-summary)=
 ## Summary
 
 - **Pitch resolution is proportional**: the just-noticeable difference is roughly $3$–$6$ cents across the musical range, reflecting the cochlea's logarithmic map. It deteriorates above about $2$ kHz and pitch perception largely fails above $5$ kHz, where phase locking stops.
@@ -364,6 +371,7 @@ The honest position is that the roughness model explains the *sensory* component
 - **Combination tones** at $f_2 - f_1$ and elsewhere arise from nonlinearity in the ear and are heard as separate pitches, not as beats.
 - **The model has limits.** It does not explain harmonic expectation, it does not equate roughness with unpleasantness, and it does not explain the special status of the octave.
 
+(review-08-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -379,6 +387,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify intervals where harmonic complex tones tend to produce strong roughness minima: “Strong minima occur near the unison, octave, fifth, and fourth because many partials coincide; a semitone usually remains rough.”
 :::
 
+(review-08-questions)=
 ## Conceptual Questions
 
 1. Explain why the just-noticeable difference in pitch is nearly constant in cents but grows steeply in hertz, and relate this to the cochlea.
@@ -397,6 +406,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 8. Give one musical phenomenon the roughness model does not explain, and say what kind of explanation it would need instead.
 
+(review-08-problems)=
 ## Problems
 
 :::{exercise}

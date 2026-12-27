@@ -20,6 +20,12 @@ exports:
     chapter: 5
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-05-summary) · [Check your understanding](#review-05-check) · [Conceptual questions](#review-05-questions) · [Problems](#review-05-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -385,6 +391,7 @@ Noise is not a defect. Synthesized instruments that get the harmonic spectrum ex
 
 There is a continuum here rather than a boundary. A cymbal's partials are so numerous and so closely spaced that the ear cannot separate them, and hears noise. A slightly unsteady sung note has partials that wander, smearing each line into a band. [Chapter 12](#ch-percussion) works along this continuum from the nearly harmonic to the frankly noisy.
 
+(review-05-summary)=
 ## Summary
 
 - **Fourier's theorem**: any periodic waveform is a sum of sinusoids at whole-number multiples of one fundamental frequency, uniquely. Periodicity forces the partials to be exact harmonics.
@@ -398,6 +405,7 @@ There is a continuum here rather than a boundary. A cymbal's partials are so num
 - **Formants** are the fixed resonances of an instrument's body. They stay put as the pitch moves, so a vowel stays recognizable across a singer's range. Source-plus-filter is the model the rest of the book uses.
 - **Noise** has a continuous spectrum and is a genuine part of musical sound, not a defect.
 
+(review-05-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -413,6 +421,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify the four stages of an ADSR envelope: “Attack, decay, sustain, and release describe how a note changes through time; spectral centroid and formants describe its spectrum.”
 :::
 
+(review-05-questions)=
 ## Conceptual Questions
 
 1. Explain why the partials of a sustained musical tone must be exact whole-number multiples of the fundamental, without referring to any particular instrument.
@@ -431,6 +440,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 8. A cymbal has a spectrum with no clear lines in it. Explain why it has no definite pitch, and relate your answer to the modes of a plate.
 
+(review-05-problems)=
 ## Problems
 
 :::{exercise}

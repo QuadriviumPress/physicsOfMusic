@@ -20,6 +20,12 @@ exports:
     chapter: 14
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-14-summary) · [Check your understanding](#review-14-check) · [Conceptual questions](#review-14-questions) · [Problems](#review-14-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -295,6 +301,7 @@ Electronic enhancement remains controversial, and the argument is worth stating 
 Students from the University of Edinburgh measure the Glasgow Royal Concert Hall. Their tests connect reverberation time and reflections to the practical work of characterizing a real performance space.
 ```
 
+(review-14-summary)=
 ## Summary
 
 - **Most of what a listener hears has reflected.** The room is part of the instrument, and beyond the **critical distance** $r_c \approx 0.057\sqrt{V/T_{60}}$ the reverberant field dominates and the inverse-square law fails.
@@ -308,6 +315,7 @@ Students from the University of Edinburgh measure the Glasgow Royal Concert Hall
 - **$T_{60}$ is not enough.** Early decay time, clarity $C_{80}$, warmth, and intimacy each correspond to something musicians can name.
 - **Lateral energy is the key discovery**: early reflections from the *sides* produce spaciousness because they reach the two ears differently, while ceiling reflections do not. Narrow shoebox halls outperform wide fan-shaped ones for that reason.
 
+(review-14-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -323,6 +331,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify three specular-reflection defects that diffusion helps cure: “Diffusion helps prevent distinct echo, repeated flutter, and curved-wall focusing by scattering reflections.”
 :::
 
+(review-14-questions)=
 ## Conceptual Questions
 
 1. Explain why a listener in the back row of a large hall hears a sound only a little quieter than one in row ten, but appreciably less clear.
@@ -341,6 +350,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 8. Explain why fan-shaped halls seat more people and generally sound worse than shoebox halls.
 
+(review-14-problems)=
 ## Problems
 
 :::{exercise}

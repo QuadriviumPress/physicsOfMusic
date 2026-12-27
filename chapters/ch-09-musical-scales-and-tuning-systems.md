@@ -20,6 +20,12 @@ exports:
     chapter: 9
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-09-summary) · [Check your understanding](#review-09-check) · [Conceptual questions](#review-09-questions) · [Problems](#review-09-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -446,6 +452,7 @@ Twelve equal divisions is one solution among many, and the alternatives are not 
 
 The general principle is the one §8.4 established. A scale and a timbre belong together. Western tuning theory is the theory of scales for instruments with harmonic partials, and it is not more fundamental than the alternatives, it is more *specialized*, and its specialization is to strings and pipes.
 
+(review-09-summary)=
 ## Summary
 
 - **An interval is a ratio**, and intervals multiply. The **cent**, $1200$ to the octave, $n = 1200\log_2 r$, makes ratios additive and is well matched to the ear, whose discrimination is $3$–$6$ cents.
@@ -458,6 +465,7 @@ The general principle is the one §8.4 established. A scale and a timbre belong 
 - **Pianos are tuned stretched**, because string stiffness makes their partials sharp, and an octave must match the partial rather than the arithmetic.
 - **Other traditions divide the octave differently**, and where their instruments have inharmonic partials those divisions are as well founded as ours.
 
+(review-09-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -473,6 +481,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify the performers who can continuously bend pitch toward just intonation: “A singer and a violinist can adjust each note continuously; a pianist and an organist are constrained by fixed pitches.”
 :::
 
+(review-09-questions)=
 ## Conceptual Questions
 
 1. Explain why intervals are ratios rather than differences, and connect the answer to the cochlea.
@@ -491,6 +500,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 8. A piano tuned to mathematically exact equal temperament sounds out of tune. Explain why, and say what a tuner does instead.
 
+(review-09-problems)=
 ## Problems
 
 :::{exercise}

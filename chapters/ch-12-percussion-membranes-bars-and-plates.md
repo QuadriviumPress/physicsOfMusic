@@ -20,6 +20,12 @@ exports:
     chapter: 12
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-12-summary) · [Check your understanding](#review-12-check) · [Conceptual questions](#review-12-questions) · [Problems](#review-12-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -339,6 +345,7 @@ A section of oil drum is hammered into a concave dish, and distinct areas of the
 
 So the steelpan turns one inharmonic plate into many nearly harmonic vibrators, and it does so by geometry alone, no undercutting, no air loading, no exploiting a missing fundamental. It is the best evidence in this chapter that tuned percussion is an engineering problem rather than a natural category, and that the problem is still being solved in new ways.
 
+(review-12-summary)=
 ## Summary
 
 - **Two-dimensional and stiffness-controlled vibrators have inharmonic modes.** A circular membrane's are set by Bessel zeros ($1: 1.59: 2.14: 2.30: \ldots$); a free-free bar's by the roots of $\cos x\cosh x = 1$ ($1: 2.76: 5.40: \ldots$).
@@ -352,6 +359,7 @@ So the steelpan turns one inharmonic plate into many nearly harmonic vibrators, 
 - **A tuned bell has five named partials**, hum, prime, tierce, quint, nominal, placed deliberately, with the tierce a *minor* third by tradition. The strike note is a construction of the ear rather than a measured mode.
 - **Tuned percussion uses three strategies**: move the modes, suppress the ones that do not fit, or exploit the missing fundamental. The steelpan adds a fourth by making many small resonators out of one plate.
 
+(review-12-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity. One question uses the chapter’s Chladni-pattern figure as a visual prompt.
@@ -367,6 +375,7 @@ Five short, auto-graded questions cycle within one compact activity. One questio
 5. **Mark the words.** Identify the five named bell partials: “The five named partials are hum, prime, tierce, quint, and nominal; the traditional tierce is a minor third.”
 :::
 
+(review-12-questions)=
 ## Conceptual Questions
 
 1. Explain why a one-dimensional string has harmonic modes and a two-dimensional membrane does not, without invoking Bessel functions by name.
@@ -385,6 +394,7 @@ Five short, auto-graded questions cycle within one compact activity. One questio
 
 8. Explain what is happening in a hard-struck cymbal that does not happen in a lightly struck one, and why this violates an assumption made throughout the book.
 
+(review-12-problems)=
 ## Problems
 
 :::{exercise}

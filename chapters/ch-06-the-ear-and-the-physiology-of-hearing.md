@@ -20,6 +20,12 @@ exports:
     chapter: 6
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-06-summary) · [Check your understanding](#review-06-check) · [Conceptual questions](#review-06-questions) · [Problems](#review-06-problems)
+
++++
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -293,6 +299,7 @@ This is the one part of the book with a practical consequence that cannot be und
 Everything outside $300$ Hz to $3.4$ kHz removed. Speech through this band stays perfectly intelligible, which is what the telephone was designed around, and it is roughly the band the outer and middle ear favor. Music through it does not survive nearly as well, which is a useful reminder that intelligibility and fidelity are different requirements.
 ```
 
+(review-06-summary)=
 ## Summary
 
 - **The ear solves an impedance-matching problem.** An air–fluid boundary reflects about $99.9\%$ of incident sound, a loss of $30$ dB; the middle ear recovers about $27$ dB of it.
@@ -306,6 +313,7 @@ Everything outside $300$ Hz to $3.4$ kHz removed. Speech through this band stays
 - **Noise-induced hearing loss is mechanical, cumulative, painless, and permanent**, since mammalian hair cells do not regenerate. Every $3$ dB halves the safe exposure time. Musician's earplugs, distance, and breaks all work.
 - **Tinnitus**, a phantom ringing or hissing, often accompanies hair-cell damage: the brain raises its gain at frequencies it no longer receives input from, and the spontaneous activity is heard as sound.
 
+(review-06-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -321,6 +329,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify the structures responsible for directional filtering, impedance matching, and frequency separation: “The pinna supplies direction-dependent filtering, the middle ear matches air to cochlear fluid, and the basilar membrane separates frequencies by place.”
 :::
 
+(review-06-questions)=
 ## Conceptual Questions
 
 1. Explain why an ear consisting only of a membrane over a fluid-filled cavity would be about $30$ dB less sensitive than a human ear, and what the middle ear does about it.
@@ -341,6 +350,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 9. Tinnitus is usually described as a sound heard in the absence of any external stimulus, yet it typically follows damage at a *specific* frequency band. Explain why the pitch of the phantom sound and the location of the damage are connected, using the tonotopic map.
 
+(review-06-problems)=
 ## Problems
 
 :::{exercise}
