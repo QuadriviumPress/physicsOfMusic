@@ -1,0 +1,18 @@
+{
+  "search": {
+    "ch-01-sound-music-and-simple-harmonic-motion": true
+  },
+  "staticDirs": [
+    "animations",
+    "h5p",
+    "audio"
+  ],
+  "required": [
+    "animations/lib/animlib.js",
+    "h5p/embed.html",
+    "audio-player.html"
+  ],
+  "staticFiles": [
+    "audio-player.html"
+  ]
+}
