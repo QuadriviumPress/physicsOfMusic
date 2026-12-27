@@ -5,12 +5,15 @@ label: ch-string-instruments
 numbering:
   enumerator: "10.%s"
   heading_1: true
+downloads:
+  - id: ch-10-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 10.1, 10.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-10-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-10-string-instruments.pdf

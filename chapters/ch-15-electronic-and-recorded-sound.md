@@ -5,12 +5,15 @@ label: ch-electronic-and-recorded-sound
 numbering:
   enumerator: "15.%s"
   heading_1: true
+downloads:
+  - id: ch-15-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 15.1, 15.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-15-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-15-electronic-and-recorded-sound.pdf

@@ -5,12 +5,15 @@ label: ch-wind-instruments
 numbering:
   enumerator: "11.%s"
   heading_1: true
+downloads:
+  - id: ch-11-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 11.1, 11.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-11-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-11-wind-instruments-and-air-column-resonance.pdf

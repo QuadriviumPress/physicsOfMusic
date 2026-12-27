@@ -5,12 +5,15 @@ label: ch-sound-and-shm
 numbering:
   enumerator: "1.%s"
   heading_1: true
+downloads:
+  - id: ch-01-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 1.1, 1.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-01-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-01-sound-music-and-simple-harmonic-motion.pdf

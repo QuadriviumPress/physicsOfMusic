@@ -5,12 +5,15 @@ label: ch-scales-and-tuning
 numbering:
   enumerator: "9.%s"
   heading_1: true
+downloads:
+  - id: ch-09-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 9.1, 9.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-09-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-09-musical-scales-and-tuning-systems.pdf

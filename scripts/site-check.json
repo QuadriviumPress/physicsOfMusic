@@ -1,6 +1,7 @@
 {
   "search": {
-    "ch-01-sound-music-and-simple-harmonic-motion": true
+    "ch-01-sound-music-and-simple-harmonic-motion": true,
+    "appendix-teaching-guide": false
   },
   "staticDirs": [
     "animations",
@@ -14,5 +15,7 @@
   ],
   "staticFiles": [
     "audio-player.html"
-  ]
+  ],
+  "maxWebBytes": 49000000,
+  "maxExportBytes": 150000000
 }

@@ -5,12 +5,15 @@ label: ch-fourier-and-timbre
 numbering:
   enumerator: "5.%s"
   heading_1: true
+downloads:
+  - id: ch-05-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 5.1, 5.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-05-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-05-fourier-analysis-harmonics-and-timbre.pdf
