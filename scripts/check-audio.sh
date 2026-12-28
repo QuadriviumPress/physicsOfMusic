@@ -19,7 +19,7 @@ fi
 
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
-cp -a scripts images "$work/"
+cp -a scripts images requirements-figures.txt "$work/"
 mkdir -p "$work/audio"
 original_images="$PWD/images"
 original_audio="$PWD/audio"

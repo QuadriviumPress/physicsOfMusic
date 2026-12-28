@@ -5,17 +5,26 @@ label: ch-the-singing-voice
 numbering:
   enumerator: "13.%s"
   heading_1: true
+downloads:
+  - id: ch-13-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 13.1, 13.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-13-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-13-the-singing-voice.pdf
     chapter: 13
 ---
+
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-13-summary) · [Check your understanding](#review-13-check) · [Conceptual questions](#review-13-questions) · [Problems](#review-13-problems)
+
++++
 
 ### Learning Objectives
 
@@ -295,6 +304,7 @@ Finally, the limits. The voice is a small instrument. A trained singer produces 
 
 Everything in this chapter is, in one way or another, a response to those constraints. The voice cannot win on power, so it wins on placement.
 
+(review-13-summary)=
 ## Summary
 
 - **The voice is a source–filter system.** The vocal folds are the source, producing a harmonic series at the pitch; the vocal tract is the filter, whose resonances, **formants**, shape it. The two are essentially independent, so pitch and vowel can vary separately.
@@ -308,6 +318,7 @@ Everything in this chapter is, in one way or another, a response to those constr
 - **The singer's formant**, near $2.9$ kHz, is produced by clustering $F_3$ to $F_5$ via a lowered larynx. It exploits a gap in the orchestra's spectrum, the ear's sensitivity peak, and the asymmetry of masking, and it is worth $20$ dB where it matters.
 - **Vibrato** helps the ear separate the voice from a steady background, and sweeps the harmonics across the formants, restoring some of the information lost at high pitch.
 
+(review-13-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -323,6 +334,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify two vocal registers: “Chest voice uses more of the fold depth, while falsetto uses mainly the edges; the passaggio is the transition between them.”
 :::
 
+(review-13-questions)=
 ## Conceptual Questions
 
 1. Explain what it means to say the voice is a source–filter system, and give one observation that shows the two stages are independent.
@@ -341,6 +353,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 8. Explain two distinct benefits of vibrato, one about separating the voice from the background and one about vowel identity.
 
+(review-13-problems)=
 ## Problems
 
 :::{exercise}
