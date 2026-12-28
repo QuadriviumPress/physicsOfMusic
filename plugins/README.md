@@ -426,7 +426,7 @@ H5P content type.
 
 The content type is [H5P](https://h5p.org), but nothing about it depends on
 h5p.com or on any other externally hosted service. Unpacked content and
-standard `.h5p` packages live under `h5p/`; `scripts/prepare-h5p.mjs` follows
+standard `.h5p` packages live under `h5p/`; `myst-prepare-h5p` follows
 their dependency metadata and generates the shared runtime tree published by
 the website. See [`../h5p/README.md`](../h5p/README.md) for the full layout and
 for how to add an activity.
