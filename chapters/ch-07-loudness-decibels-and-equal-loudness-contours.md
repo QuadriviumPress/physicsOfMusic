@@ -5,17 +5,26 @@ label: ch-loudness
 numbering:
   enumerator: "7.%s"
   heading_1: true
+downloads:
+  - id: ch-07-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 7.1, 7.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-07-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-07-loudness-decibels-and-equal-loudness-contours.pdf
     chapter: 7
 ---
+
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-07-summary) · [Check your understanding](#review-07-check) · [Conceptual questions](#review-07-questions) · [Problems](#review-07-problems)
+
++++
 
 ### Learning Objectives
 
@@ -362,6 +371,7 @@ The critical band is the ear's frequency-resolution limit, and it does a great d
 - Noise masks a tone only if the noise lies within about a critical band of it.
 - Loudness adds differently within and across critical bands. Spread the same energy across several bands and it sounds louder than if it is concentrated in one; so a chord is louder than a single note of the same total intensity, and a full orchestration carries further than a doubled unison.
 
+(review-07-summary)=
 ## Summary
 
 - **Intensity goes as pressure squared.** The decibel therefore has two forms: $10\log_{10}$ for intensity and power, $20\log_{10}$ for pressure and amplitude. They describe the same sound.
@@ -375,6 +385,7 @@ The critical band is the ear's frequency-resolution limit, and it does a great d
 - **Masking** renders an audible sound inaudible, spreading much further upward in frequency than downward. It is the basis of perceptual audio coding.
 - **The critical band** is the ear's resolution limit, roughly a third of an octave, hence roughly constant in musical terms. It underlies roughness, dissonance, and the way loudness sums across a spectrum.
 
+(review-07-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -390,6 +401,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify the two ideas explaining why quiet playback loses bass: “At low levels the ear is less sensitive to low frequencies, and equal-loudness contours flatten as the overall level rises.”
 :::
 
+(review-07-questions)=
 ## Conceptual Questions
 
 1. Explain why the decibel scale uses $10\log$ for intensity and $20\log$ for pressure, and why both give the same level for the same sound.
@@ -408,6 +420,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 8. Explain how masking allows an audio codec to discard part of a signal without an audible change, and state what would go wrong if the codec's model of masking were inaccurate.
 
+(review-07-problems)=
 ## Problems
 
 :::{exercise}

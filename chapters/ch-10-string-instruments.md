@@ -5,17 +5,26 @@ label: ch-string-instruments
 numbering:
   enumerator: "10.%s"
   heading_1: true
+downloads:
+  - id: ch-10-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 10.1, 10.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-10-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-10-string-instruments.pdf
     chapter: 10
 ---
+
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-10-summary) · [Check your understanding](#review-10-check) · [Conceptual questions](#review-10-questions) · [Problems](#review-10-problems)
+
++++
 
 ### Learning Objectives
 
@@ -352,6 +361,7 @@ The mathematically exact octave is the one that beats. This is the reverse of wh
 
 A well-tuned concert grand is therefore about $30$ cents sharp at the top and $30$ cents flat at the bottom: a spread of more than half a semitone across the instrument. Nobody hears it as out of tune. Played against an exactly equal-tempered synthesizer, the piano is the one that sounds right.
 
+(review-10-summary)=
 ## Summary
 
 - **A string's modes are harmonic**, $f_n = (n/2L)\sqrt{T/\mu}$. Length is the player's lever ($1/L$), tension the tuner's ($\sqrt{T}$, so an octave costs four times), mass the maker's ($1/\sqrt\mu$).
@@ -365,6 +375,7 @@ A well-tuned concert grand is therefore about $30$ cents sharp at the top and $3
 - **Piano hammers strike at about $L/7$** to suppress the seventh harmonic, which is $31$ cents flat of any key. Multiple strings per note exist mainly for the two-stage decay they produce, not for loudness.
 - **Piano tuning is stretched** because string stiffness makes partials sharp: a beatless octave is wider than $2{:}1$, and the accumulated result is the Railsback curve, about $\pm30$ cents at the extremes.
 
+(review-10-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -380,6 +391,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify the two components that chiefly couple an acoustic string to air: “The string drives the bridge, which drives the soundboard; the large moving surface then radiates efficiently.”
 :::
 
+(review-10-questions)=
 ## Conceptual Questions
 
 1. Explain why instruments change pitch mainly by changing length rather than tension, using the exponents in $f = (1/2L)\sqrt{T/\mu}$.
@@ -398,6 +410,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 8. Explain why the octave that beats on a piano is the mathematically exact one, and what a tuner does instead.
 
+(review-10-problems)=
 ## Problems
 
 :::{exercise}

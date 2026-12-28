@@ -23,10 +23,14 @@ if ! command -v ffmpeg >/dev/null 2>&1; then
 fi
 
 "$PYTHON" - <<'PY'
+from pathlib import Path
 import matplotlib
-if matplotlib.__version__ != "3.11.1":
+
+[required] = [line.split("==")[1] for line in Path("requirements-figures.txt").read_text().splitlines()
+              if line.startswith("matplotlib==")]
+if matplotlib.__version__ != required:
     raise SystemExit(
-        f"Matplotlib 3.11.1 is required for deterministic SVGs; found {matplotlib.__version__}. "
+        f"Matplotlib {required} is required for deterministic SVGs; found {matplotlib.__version__}. "
         "Install requirements-figures.txt first."
     )
 PY

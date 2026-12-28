@@ -1,5 +1,5 @@
 # Pin the renderer because Matplotlib versions change SVG geometry and metadata.
-matplotlib==3.11.1
+matplotlib==3.11.2
 numpy==2.5.5
 scipy==1.18.1
 pillow==13.0.0
