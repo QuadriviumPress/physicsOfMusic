@@ -27,6 +27,12 @@ thing it is about.
 
 +++ { "tags": ["no-pdf"] }
 
+## Start reading
+
+Begin with [Sound, Music, and Simple Harmonic Motion](chapters/ch-01-sound-music-and-simple-harmonic-motion.md).
+Predict what you will hear before playing each example. Use Check Your
+Understanding to test your predictions, then try the end-of-chapter problems.
+
 ## Contents
 
 :::{toc}
