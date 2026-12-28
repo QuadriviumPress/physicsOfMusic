@@ -173,11 +173,11 @@
  * `style` takes one file, so the rules for all media plugins live here rather
  * than beside each plugin. Six groups, in order:
  *
- *   1. {simulation} / {openlyceum} / {phet}   plugins/simulation.mjs
+ *   1. {simulation} / {openlyceum} / {phet}   myst-media/simulation.mjs
  *   2. {audio}                                plugins/audio.mjs
- *   3. {animation}                            plugins/animation.mjs
- *   4. {video}                                plugins/video.mjs
- *   5. {h5p}                                  plugins/h5p.mjs
+ *   3. {animation}                            myst-media/animation.mjs
+ *   4. {video}                                myst-media/video.mjs
+ *   5. {h5p}                                  myst-media/h5p.mjs
  *   6. book styles
  *
  * Groups 1, 3, 4, and 5 are load-bearing. Those directives emit a website-only

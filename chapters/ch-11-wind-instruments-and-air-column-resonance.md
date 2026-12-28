@@ -5,17 +5,26 @@ label: ch-wind-instruments
 numbering:
   enumerator: "11.%s"
   heading_1: true
+downloads:
+  - id: ch-11-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 11.1, 11.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-11-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-11-wind-instruments-and-air-column-resonance.pdf
     chapter: 11
 ---
+
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-11-summary) · [Check your understanding](#review-11-check) · [Conceptual questions](#review-11-questions) · [Problems](#review-11-problems)
+
++++
 
 ### Learning Objectives
 
@@ -349,6 +358,7 @@ The combinations are systematically sharp, and the reason is arithmetic. Each va
 
 Players and makers address this in three ways: alternate fingerings, a movable slide on the first or third valve operated while playing, and compensating systems that route the air through extra tubing when certain combinations are used. None is a complete solution, so brass intonation is a skill rather than a property of the instrument.
 
+(review-11-summary)=
 ## Summary
 
 - **In a wind instrument the resonator sets the pitch**, and the reed, lips, or air jet is a valve that locks to it. This inverts the string instrument's arrangement.
@@ -362,6 +372,7 @@ Players and makers address this in three ways: alternate fingerings, a movable s
 - **The pedal tone** is a missing fundamental: the lips buzz at a frequency the instrument barely radiates, and the ear supplies it from the harmonics.
 - **Valve combinations are systematically sharp**, because a fixed length added to an already-lengthened tube lowers the pitch by less than intended. Slides have no such problem.
 
+(review-11-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -377,6 +388,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify the two brass-instrument features that pull resonances toward a useful harmonic series: “The mouthpiece lowers upper resonances and the bell raises lower resonances.”
 :::
 
+(review-11-questions)=
 ## Conceptual Questions
 
 1. Explain why removing the bore from a clarinet stops it playing a musical note, and why removing the body from a violin does not.
@@ -395,6 +407,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 8. Explain why pressing two valves together produces a note that is sharp, and name one remedy.
 
+(review-11-problems)=
 ## Problems
 
 :::{exercise}

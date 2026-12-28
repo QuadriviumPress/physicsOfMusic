@@ -5,17 +5,26 @@ label: ch-electronic-and-recorded-sound
 numbering:
   enumerator: "15.%s"
   heading_1: true
+downloads:
+  - id: ch-15-pdf
+    title: Download chapter PDF
 exports:
   # A standalone offprint of this chapter, for students who want to print
   # or work from one chapter. `chapter:` is a templates/book option: it
   # switches the class to article and starts the section counter, so the
   # reading sections stay numbered 15.1, 15.2 ... as in the full book.
-  - id: chapter-pdf
+  - id: ch-15-pdf
     format: pdf
     template: ../templates/book
     output: ../exports/ch-15-electronic-and-recorded-sound.pdf
     chapter: 15
 ---
+
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-15-summary) · [Check your understanding](#review-15-check) · [Conceptual questions](#review-15-questions) · [Problems](#review-15-problems)
+
++++
 
 ### Learning Objectives
 
@@ -385,6 +394,7 @@ Modern practice therefore records **dry**, close-miked, in a treated room, and a
 
 And so the book's last idea is one of its first. [Chapter 3](#ch-superposition) established superposition; [Chapter 14](#ch-room-acoustics) established that a room's effect is completely described by its impulse response; and convolution reverb is nothing but those two facts applied at forty-four thousand samples per second. A recording engineer placing a soloist in the Concertgebouw is doing linear superposition, very fast.
 
+(review-15-summary)=
 ## Summary
 
 - **Dynamic microphones** use a coil and magnet; **condensers** use a variable capacitor and a much lighter diaphragm. Both want a well-damped resonance outside the audio band, low $Q$, as in [Chapter 4](#ch-resonance).
@@ -399,6 +409,7 @@ And so the book's last idea is one of its first. [Chapter 3](#ch-superposition) 
 - **Additive synthesis** specifies every partial; **subtractive** filters a rich source and is the source–filter model again; **FM** generates Bessel-weighted sidebands from two oscillators, giving inharmonic spectra cheaply.
 - **Stereo works by summing localization**, reproducing interaural time and level differences but not the pinna cues that distinguish front from back. **Convolution reverb** is superposition plus a measured impulse response.
 
+(review-15-check)=
 ## Check Your Understanding
 
 Five short, auto-graded questions cycle within one compact activity, using five different response styles.
@@ -414,6 +425,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 5. **Mark the words.** Identify the two processes that create new frequency components: “FM synthesis generates sidebands, and nonlinear distortion creates new frequencies; subtractive filtering only rebalances frequencies already present.”
 :::
 
+(review-15-questions)=
 ## Conceptual Questions
 
 1. Explain why a condenser microphone tracks transients better than a dynamic one.
@@ -434,6 +446,7 @@ Five short, auto-graded questions cycle within one compact activity, using five 
 
 9. Explain why perceptual codecs handle a sustained organ chord better than applause.
 
+(review-15-problems)=
 ## Problems
 
 :::{exercise}
