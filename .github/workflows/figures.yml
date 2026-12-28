@@ -25,6 +25,11 @@ concurrency:
   group: assets-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
+# Keep the same NumPy math kernels on AVX2 and AVX-512 runners.
+# Last-bit differences can change SVG path IDs and embedded rasters.
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V4,AVX512_ICL,AVX512_SPR
+
 jobs:
   figures:
     name: Chapter figures
