@@ -6,13 +6,12 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
-// `scripts/setup-pwa.mjs` is a top-level script keyed on `process.cwd()`, not an
-// importable module, so each case runs it against a throwaway build tree. Like
-// the plugins, it reads BASE_URL once at startup; unlike them, it bakes the
+// `myst-tools pwa` works on `process.cwd()`, so each case runs it against a
+// throwaway build tree. Like the plugins, it reads BASE_URL once at startup; unlike them, it bakes the
 // result into the manifest, the service-worker scope, and every HTML page, so a
 // wrong prefix breaks installation and offline reading rather than one embed.
 const repoRoot = fileURLToPath( new URL( '..', import.meta.url ) );
-const script = path.join( repoRoot, 'scripts', 'setup-pwa.mjs' );
+const script = path.join( repoRoot, 'node_modules', '@quadriviumpress', 'myst-tools', 'cli.mjs' );
 
 const MINIMAL_CONFIG = `version: 1
 project:
@@ -43,6 +42,11 @@ function project( { baseUrl, config = MINIMAL_CONFIG, pages = { 'index.html': PA
   for ( const file of [ 'offline.html', 'service-worker.js' ] ) {
     fs.copyFileSync( path.join( repoRoot, 'pwa', file ), path.join( dir, 'pwa', file ) );
   }
+  // The command takes the theme color from the first file and H5P handling from the second.
+  for ( const file of [ 'scripts/site-check.json', 'h5p/embed.html' ] ) {
+    fs.mkdirSync( path.dirname( path.join( dir, file ) ), { recursive: true } );
+    fs.copyFileSync( path.join( repoRoot, file ), path.join( dir, file ) );
+  }
   for ( const [ name, contents ] of Object.entries( pages ) ) {
     const target = path.join( dir, '_build', 'html', name );
     fs.mkdirSync( path.dirname( target ), { recursive: true } );
@@ -62,7 +66,7 @@ function project( { baseUrl, config = MINIMAL_CONFIG, pages = { 'index.html': PA
       else {
         env.BASE_URL = baseUrl;
       }
-      return spawnSync( process.execPath, [ script ], { cwd: dir, env, encoding: 'utf8' } );
+      return spawnSync( process.execPath, [ script, 'pwa' ], { cwd: dir, env, encoding: 'utf8' } );
     }
   };
 }
