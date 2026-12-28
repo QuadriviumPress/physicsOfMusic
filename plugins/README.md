@@ -3,22 +3,22 @@
 Six plugins, and the first five are about the same problem: the website can do
 things paper cannot, and the book has to survive being printed anyway.
 
-- [`simulation.mjs`](simulation.mjs) — embeds a running browser simulation on
+- [`myst-media/simulation.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/simulation.mjs) — embeds a running browser simulation on
   the website and falls back to a screenshot, a caption, and a link everywhere
   else. Provides `{simulation}`, `{openlyceum}`, `{phet}`, `{phet-legacy}`.
 - [`audio.mjs`](audio.mjs) — builds an audio-example figure: inline website
   controls, the waveform and spectrum of a clip, a transcript, and a durable
   link. Provides `{audio}` (alias `{sound}`).
-- [`animation.mjs`](animation.mjs) — embeds one of the book's own short,
+- [`myst-media/animation.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/animation.mjs) — embeds one of the book's own short,
   looping animations on the website and falls back to the matching static SVG
   figure everywhere else. Provides `{animation}` (alias `{anim}`).
-- [`video.mjs`](video.mjs) — embeds a YouTube or Vimeo video on the website and
+- [`myst-media/video.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/video.mjs) — embeds a YouTube or Vimeo video on the website and
   falls back to a poster image and a durable source link everywhere else.
   Provides `{video}`.
-- [`h5p.mjs`](h5p.mjs) — embeds one of the book's own self-hosted H5P
+- [`myst-media/h5p.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/h5p.mjs) — embeds one of the book's own self-hosted H5P
   "check your understanding" exercises and falls back to the question, written
   out ungraded, everywhere else. Provides `{h5p}`.
-- [`export.mjs`](export.mjs) — rewrites the node types no export renderer
+- [`myst-media/export.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/export.mjs) — rewrites the node types no export renderer
   handles into ones every renderer handles. Inert unless `MYST_PRINT` is set.
 
 The five `.mjs` media plugins are registered in [`../myst.yml`](../myst.yml)
@@ -27,12 +27,12 @@ alongside `export.mjs`:
 ```yaml
 project:
   plugins:
-    - plugins/simulation.mjs
+    - node_modules/@quadriviumpress/myst-media/simulation.mjs
     - plugins/audio.mjs
-    - plugins/animation.mjs
-    - plugins/video.mjs
-    - plugins/h5p.mjs
-    - plugins/export.mjs
+    - node_modules/@quadriviumpress/myst-media/animation.mjs
+    - node_modules/@quadriviumpress/myst-media/video.mjs
+    - node_modules/@quadriviumpress/myst-media/h5p.mjs
+    - node_modules/@quadriviumpress/myst-media/export.mjs
 site:
   options:
     style: css/custom.css

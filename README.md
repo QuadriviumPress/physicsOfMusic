@@ -133,7 +133,7 @@ Sweep the frequency; the string ignores you until you hit a harmonic.
 ````
 
 `{openlyceum}`, `{phet}`, `{phet-legacy}`, and `{simulation}` are supplied by
-[`plugins/simulation.mjs`](plugins/simulation.mjs). On the website this is a live
+[`myst-media/simulation.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/simulation.mjs). On the website this is a live
 simulation; in print it becomes a screenshot with its caption and a link.
 
 **Verify a new simulation slug before citing it.** A slug that does not exist
@@ -176,7 +176,7 @@ npm run build:chapters    # per-chapter offprints
 Requires Node 26, a TeX Live with XeLaTeX and latexmk, Inkscape (MyST converts
 SVG to PDF with it and nothing else), pandoc, and poppler-utils.
 
-Two environment variables steer `plugins/export.mjs`; neither is set for the
+Two environment variables steer `myst-media/export.mjs`; neither is set for the
 website build, where the plugin is inert:
 
 | Variable | Values | Effect |
