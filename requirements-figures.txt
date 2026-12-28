@@ -1,12 +1,6 @@
-# Pin the renderer because Matplotlib versions change SVG geometry and metadata.
+# Bindery renderer pins
 matplotlib==3.11.2
 numpy==2.5.5
-scipy==1.18.1
-pillow==13.0.0
-# fontTools reads the Bravura WOFF2 that scripts/notation_text_to_path.py
-# converts to paths; WOFF2 is brotli-compressed, and fontTools will not open
-# one without this.
-brotli==1.2.1
 contourpy==1.4.0
 cycler==0.12.1
 fonttools==4.69.1
@@ -15,3 +9,10 @@ packaging==26.4
 pyparsing==3.3.4
 python-dateutil==4.0.0
 six==1.17.0
+# End Bindery renderer pins
+scipy==1.18.1
+pillow==13.0.0
+# fontTools reads the Bravura WOFF2 that scripts/notation_text_to_path.py
+# converts to paths; WOFF2 is brotli-compressed, and fontTools will not open
+# one without this.
+brotli==1.2.1

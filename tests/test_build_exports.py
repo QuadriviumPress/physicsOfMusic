@@ -12,6 +12,9 @@ class BuildExportsTests(unittest.TestCase):
             (root / "scripts").mkdir()
             script = root / "scripts/build-exports.sh"
             shutil.copy(Path(__file__).resolve().parents[1] / "scripts/build-exports.sh", script)
+            tools = Path(__file__).resolve().parents[1] / "node_modules/@quadriviumpress/myst-tools"
+            (root / "node_modules/@quadriviumpress").mkdir(parents=True)
+            (root / "node_modules/@quadriviumpress/myst-tools").symlink_to(tools)
             launcher = root / "scripts/run-myst.mjs"
             launcher.write_text(
                 "import fs from 'node:fs';\n"
