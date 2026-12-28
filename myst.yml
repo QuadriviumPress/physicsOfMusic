@@ -63,25 +63,25 @@ project:
     ISO: International Organization for Standardization
     NIHL: noise-induced hearing loss
   plugins:
-    - plugins/simulation.mjs
+    - node_modules/@quadriviumpress/myst-media/simulation.mjs
     # Audio examples: inline website controls plus a waveform, transcript, and
     # durable link for static and accessible outputs.
     - plugins/audio.mjs
     # Short looping animations for figures showing something time-varying,
     # falling back to the existing static SVG figure everywhere but the
-    # website; see plugins/animation.mjs.
-    - plugins/animation.mjs
+    # website; see myst-media/animation.mjs.
+    - node_modules/@quadriviumpress/myst-media/animation.mjs
     # YouTube and Vimeo embeds, with a poster image and durable source link for
-    # PDF, Word, Markdown, and browser print; see plugins/video.mjs.
-    - plugins/video.mjs
+    # PDF, Word, Markdown, and browser print; see myst-media/video.mjs.
+    - node_modules/@quadriviumpress/myst-media/video.mjs
     # Self-hosted H5P activities: authoring inputs in `h5p/` are dependency-
     # resolved into a generated static tree and played by h5p-standalone, with
-    # no server or database; see plugins/h5p.mjs and h5p/README.md.
-    - plugins/h5p.mjs
+    # no server or database; see myst-media/h5p.mjs and h5p/README.md.
+    - node_modules/@quadriviumpress/myst-media/h5p.mjs
     # Rewrites exercises, solutions, margin notes and dropdowns into nodes the
     # LaTeX/DOCX renderers understand. Inert unless MYST_PRINT is set, so the
-    # website build is untouched; see plugins/export.mjs.
-    - plugins/export.mjs
+    # website build is untouched; see myst-media/export.mjs.
+    - node_modules/@quadriviumpress/myst-media/export.mjs
   # Stable, same-origin URLs used by the iframe-based audio player, the figure
   # animations, and the H5P activities. Linked media is normally
   # content-hashed; these copies intentionally preserve /audio/…,
@@ -94,7 +94,7 @@ project:
     # includes exactly the dependency union required by the current activities.
     - .generated/h5p
   # The simulation, animation, video, and H5P directives emit an iframe for
-  # the website beside a static image for print. plugins/export.mjs strips
+  # the website beside a static image for print. myst-media/export.mjs strips
   # the iframe before the tex renderer sees it, but a stray one must not fail
   # the build.
   error_rules:
@@ -262,5 +262,5 @@ site:
     # right-hand outline to those assignable units (plus Summary / Problems).
     outline_maxdepth: 2
     # Hides the static simulation screenshots and audio fallbacks on screen and
-    # swaps them back in for print; see plugins/simulation.mjs, plugins/audio.mjs.
+    # swaps them back in for print; see myst-media/simulation.mjs, plugins/audio.mjs.
     style: css/custom.css
