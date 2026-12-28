@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: physics-of-music
   title: Physics of Music
@@ -242,13 +244,7 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: Physics of Music
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
   actions:
     - title: GitHub
       url: https://github.com/QuadriviumPress/physicsOfMusic

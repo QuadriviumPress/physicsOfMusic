@@ -39,7 +39,7 @@ npm run notation:render
 - Notation and audio scripts: `notation:render`, `notation:check`, `audio:render`, `audio:check`.
 - Print exports: `build:exports`, `build:pdf`, `build:chapters`, `build:docx`, plus `test:exports` and `check:figures`.
 - `devDependencies` also includes `fflate`, `jsdom`, and `vexflow`.
-- `scripts/setup-pwa.mjs` deletes the duplicate `/build/h5p` copy and marks H5P iframes `loading="lazy"`.
+- `myst-tools pwa` deletes the duplicate `/build/h5p` copy and marks H5P iframes `loading="lazy"`.
 
 ## Presentation gap
 
@@ -47,7 +47,7 @@ Problems already use `{exercise}` and `{solution}` dropdowns. Fences are colon-s
 
 ## Published site checks
 
-Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+Both `build` and `check` run `myst-tools check-site`. Keep the published
 page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
-For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+For reviewed JPEG photographs, `npx myst-tools photos images/photo.jpg`
 writes a sibling AVIF. Preserve the original and its attribution.
