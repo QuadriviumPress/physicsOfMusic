@@ -64,9 +64,6 @@ project:
     NIHL: noise-induced hearing loss
   plugins:
     - node_modules/@quadriviumpress/myst-media/simulation.mjs
-    # Audio examples: inline website controls plus a waveform, transcript, and
-    # durable link for static and accessible outputs.
-    - plugins/audio.mjs
     # Short looping animations for figures showing something time-varying,
     # falling back to the existing static SVG figure everywhere but the
     # website; see myst-media/animation.mjs.
@@ -78,6 +75,9 @@ project:
     # resolved into a generated static tree and played by h5p-standalone, with
     # no server or database; see myst-media/h5p.mjs and h5p/README.md.
     - node_modules/@quadriviumpress/myst-media/h5p.mjs
+    # Audio examples: inline website controls plus a waveform, transcript, and
+    # durable link for static and accessible outputs.
+    - plugins/audio.mjs
     # Rewrites exercises, solutions, margin notes and dropdowns into nodes the
     # LaTeX/DOCX renderers understand. Inert unless MYST_PRINT is set, so the
     # website build is untouched; see myst-media/export.mjs.
