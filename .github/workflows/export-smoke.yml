@@ -7,7 +7,6 @@ on:
       - 'plugins/**'
       - 'templates/**'
       - 'scripts/build-exports.sh'
-      - 'scripts/run-myst.mjs'
       - 'scripts/tex-to-docx.py'
       - 'myst.yml'
       - 'package*.json'

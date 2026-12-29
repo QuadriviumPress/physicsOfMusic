@@ -41,7 +41,6 @@ npm run notation:render
 
 ## Intentional differences
 
-- `start`, `build`, and `check` invoke MyST through `scripts/run-myst.mjs`, which supplies the npm version MyST's own probe fails to read.
 - `check:toolchain`, `h5p:check`, `h5p:generate`, and `h5p:prepare` support H5P. `verify` runs the H5P check before prepare.
 - `verify` also runs the project validator and `npm test`.
 - Notation and audio scripts: `notation:render`, `notation:check`, `audio:render`, `audio:check`.

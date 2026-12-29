@@ -15,12 +15,15 @@ class BuildExportsTests(unittest.TestCase):
             tools = Path(__file__).resolve().parents[1] / "node_modules/@quadriviumpress/myst-tools"
             (root / "node_modules/@quadriviumpress").mkdir(parents=True)
             (root / "node_modules/@quadriviumpress/myst-tools").symlink_to(tools)
-            launcher = root / "scripts/run-myst.mjs"
+            launcher = root / "node_modules/.bin/myst"
+            launcher.parent.mkdir()
             launcher.write_text(
-                "import fs from 'node:fs';\n"
+                "#!/usr/bin/env node\n"
+                "const fs = require('node:fs');\n"
                 "fs.mkdirSync('exports', { recursive: true });\n"
                 "fs.writeFileSync('exports/physics-of-music.pdf', 'PDF fixture');\n"
             )
+            launcher.chmod(0o755)
             result = subprocess.run(["bash", str(script), "pdf"], capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             self.assertEqual(
@@ -28,6 +31,6 @@ class BuildExportsTests(unittest.TestCase):
                 {"physics-of-music.pdf", "physics-of-music-student.pdf"},
             )
             self.assertIn("physics-of-music-student.pdf", result.stdout)
-            launcher.write_text("process.exit(17);\n")
+            launcher.write_text("#!/usr/bin/env node\nprocess.exit(17);\n")
             result = subprocess.run(["bash", str(script), "pdf"], capture_output=True, text=True)
             self.assertEqual(result.returncode, 17)
