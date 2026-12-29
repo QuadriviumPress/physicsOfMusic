@@ -16,3 +16,6 @@ work/
 /exports/
 __pycache__/
 *.py[cod]
+
+# Staged from the pinned npm package
+/h5p/player/

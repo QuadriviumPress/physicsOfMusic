@@ -32,7 +32,8 @@
     "audio:check": "scripts/check-audio.sh",
     "audio:render": "scripts/render-audio.sh",
     "notation:check": "scripts/check-notation.sh",
-    "notation:render": "node scripts/render-notation.mjs && python3 scripts/notation_text_to_path.py"
+    "notation:render": "node scripts/render-notation.mjs && python3 scripts/notation_text_to_path.py",
+    "preh5p:prepare": "node -e \"const fs = require('node:fs'); fs.rmSync('h5p/player', {recursive:true, force:true}); fs.cpSync('node_modules/h5p-standalone/dist', 'h5p/player', {recursive:true})\""
   },
   "devDependencies": {
     "mystmd": "1.15.0",
@@ -41,6 +42,7 @@
     "@quadriviumpress/myst-media": "1.1.0",
     "@quadriviumpress/myst-tools": "2.6.0",
     "fflate": "0.8.4",
+    "h5p-standalone": "3.8.2",
     "jsdom": "31.3.0",
     "vexflow": "5.12.0"
   }

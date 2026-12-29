@@ -12,7 +12,7 @@ test('website CSS shows the player without also showing its poster', () => {
   const posterRule = rules.find(rule => rule.selectorText === '.video-placeholder');
   assert.equal(posterRule?.style.display, 'none');
 
-  const printRules = [...rules.find(rule => rule.media?.mediaText === 'print').cssRules];
+  const printRules = rules.filter(rule => rule.media?.mediaText === 'print').flatMap(rule => [...rule.cssRules]);
   const hiddenInPrint = printRules.find(rule => rule.selectorText?.includes('.video-frame'));
   const shownInPrint = printRules.find(rule => rule.selectorText?.includes('.video-placeholder'));
   assert.equal(hiddenInPrint?.style.display, 'none');
