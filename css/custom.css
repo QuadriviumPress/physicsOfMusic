@@ -294,8 +294,6 @@
   .h5p-fallback { display: block; }
 }
 
-/* End Bindery media styles */
-
 /*
  * MyST has no audio node, so the live controls are served by a compact iframe.
  * The theme gives every iframe a 60% aspect ratio; override that here so an
@@ -318,6 +316,12 @@
 .audio-link a {
   font-weight: 600;
 }
+
+@media print {
+  .audio-player { display: none; }
+}
+
+/* End Bindery media styles */
 
 /*
  * Most plot SVGs were drawn for a light page and have transparent canvases.
@@ -345,8 +349,4 @@ figure img[src*="/images/open/"] {
   object-fit: contain;
   margin-left: auto;
   margin-right: auto;
-}
-
-@media print {
-  .audio-player { display: none; }
 }

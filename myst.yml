@@ -68,7 +68,7 @@ project:
     - node_modules/@quadriviumpress/myst-media/animation.mjs
     - node_modules/@quadriviumpress/myst-media/video.mjs
     - node_modules/@quadriviumpress/myst-media/h5p.mjs
-    - plugins/audio.mjs
+    - node_modules/@quadriviumpress/myst-media/audio.mjs
     - node_modules/@quadriviumpress/myst-media/export.mjs
   static_files:
     - audio
@@ -245,5 +245,5 @@ site:
     # right-hand outline to those assignable units (plus Summary / Problems).
     outline_maxdepth: 2
     # Hides the static simulation screenshots and audio fallbacks on screen and
-    # swaps them back in for print; see myst-media/simulation.mjs, plugins/audio.mjs.
+    # swaps them back in for print; see myst-media/simulation.mjs, node_modules/@quadriviumpress/myst-media/audio.mjs.
     style: css/custom.css

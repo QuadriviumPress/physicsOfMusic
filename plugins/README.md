@@ -6,7 +6,7 @@ things paper cannot, and the book has to survive being printed anyway.
 - [`myst-media/simulation.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/simulation.mjs) — embeds a running browser simulation on
   the website and falls back to a screenshot, a caption, and a link everywhere
   else. Provides `{simulation}`, `{openlyceum}`, `{phet}`, `{phet-legacy}`.
-- [`audio.mjs`](audio.mjs) — builds an audio-example figure: inline website
+- `@quadriviumpress/myst-media/audio.mjs` — builds an audio-example figure: inline website
   controls, the waveform and spectrum of a clip, a transcript, and a durable
   link. Provides `{audio}` (alias `{sound}`).
 - [`myst-media/animation.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/animation.mjs) — embeds one of the book's own short,
@@ -28,17 +28,17 @@ alongside `export.mjs`:
 project:
   plugins:
     - node_modules/@quadriviumpress/myst-media/simulation.mjs
-    - plugins/audio.mjs
     - node_modules/@quadriviumpress/myst-media/animation.mjs
     - node_modules/@quadriviumpress/myst-media/video.mjs
     - node_modules/@quadriviumpress/myst-media/h5p.mjs
+    - node_modules/@quadriviumpress/myst-media/audio.mjs
     - node_modules/@quadriviumpress/myst-media/export.mjs
 site:
   options:
     style: css/custom.css
 ```
 
-The stylesheet the simulation, animation, video, and H5P plugins depend on lives in
+The stylesheet the simulation, animation, video, audio, and H5P plugins depend on lives in
 [`../css/custom.css`](../css/custom.css), not beside the plugins: MyST's
 `site.options.style` takes exactly one file, and the book needs all media rules
 in that file. Sections 1, 3, 4, and 5 of that file are load-bearing — without
@@ -501,7 +501,7 @@ types this book leans on are not in that set:
 | `solution` | `:::{solution}` | every worked solution vanishes |
 | `aside` | `:::{margin}` | every margin note vanishes |
 | `details` | `:::{dropdown}` | every optional derivation vanishes |
-| `iframe` | simulation, animation, video, and H5P directives | intended — the sibling fallback carries it |
+| `iframe` | simulation, animation, video, audio, and H5P directives | intended — the sibling fallback carries it |
 
 Since a plugin cannot supply a renderer, `export.mjs` rewrites those nodes into
 ones the renderer already understands, and only while an export is being built.

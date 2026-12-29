@@ -9,7 +9,7 @@ audio/<id>.mp3      the clip
 images/<id>.svg     its waveform and spectrum
 ```
 
-`plugins/audio.mjs` defaults to exactly that pair, so a single-clip
+`node_modules/@quadriviumpress/myst-media/audio.mjs` defaults to exactly that pair, so a single-clip
 `` ```{audio} <id> `` directive needs no options. Both are committed, because
 the Pages build runs `myst build --html` and has no Python.
 
