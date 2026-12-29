@@ -39,6 +39,7 @@ jobs:
     uses: QuadriviumPress/bindery/.github/workflows/figures.yml@main
     with:
       python-version: "3.14"
+      pillow-headers: true
 
   audio:
     name: Audio examples
@@ -51,6 +52,7 @@ jobs:
           python-version: '3.14'
           cache: pip
           cache-dependency-path: requirements-figures.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y libjpeg-dev zlib1g-dev
       - run: python -m pip install -r requirements-figures.txt
       - name: Install ffmpeg
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
@@ -71,6 +73,7 @@ jobs:
           python-version: '3.14'
           cache: pip
           cache-dependency-path: requirements-figures.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y libjpeg-dev zlib1g-dev
       - run: python -m pip install -r requirements-figures.txt
       - run: npm ci
       - run: scripts/check-notation.sh
