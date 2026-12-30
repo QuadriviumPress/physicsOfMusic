@@ -38,10 +38,6 @@ function project( { baseUrl, config = MINIMAL_CONFIG, pages = { 'index.html': PA
   fs.writeFileSync( path.join( dir, 'myst.yml' ), config );
   fs.mkdirSync( path.join( dir, 'images' ), { recursive: true } );
   fs.copyFileSync( path.join( repoRoot, 'images', 'logo.svg' ), path.join( dir, 'images', 'logo.svg' ) );
-  fs.mkdirSync( path.join( dir, 'pwa' ), { recursive: true } );
-  for ( const file of [ 'offline.html', 'service-worker.js' ] ) {
-    fs.copyFileSync( path.join( repoRoot, 'pwa', file ), path.join( dir, 'pwa', file ) );
-  }
   // The command takes the theme color from the first file and H5P handling from the second.
   for ( const file of [ 'scripts/site-check.json', 'h5p/embed.html' ] ) {
     fs.mkdirSync( path.dirname( path.join( dir, file ) ), { recursive: true } );
