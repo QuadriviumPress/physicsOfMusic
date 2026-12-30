@@ -19,6 +19,8 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+from figure_output import save_illustration
+
 IMAGES = Path(__file__).resolve().parents[2] / "images"
 
 # Palette shared with the hand-drawn SVG schematics.
@@ -69,18 +71,7 @@ def use_style():
 
 def save(fig, name):
     """Save *fig* as ``images/<name>.svg`` and report the byte size."""
-    IMAGES.mkdir(exist_ok=True)
-    path = IMAGES / f"{name}.svg"
-    fig.savefig(
-        path,
-        format="svg",
-        bbox_inches="tight",
-        pad_inches=0.12,
-        metadata={"Date": "2026-01-01"},
-    )
-    plt.close(fig)
-    print(f"  wrote {path.relative_to(IMAGES.parent)}  ({path.stat().st_size // 1024} KB)")
-    return path
+    return save_illustration(fig, name, IMAGES)
 
 
 def waveform(ax, t, y, color=BLUE, label=None, ms_axis=True):
