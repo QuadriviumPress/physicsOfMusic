@@ -13,7 +13,7 @@
     "check:toolchain": "myst-tools check-toolchain",
     "h5p:check": "node scripts/generate-h5p-quizzes.mjs --check",
     "h5p:generate": "node scripts/generate-h5p-quizzes.mjs",
-    "h5p:prepare": "myst-prepare-h5p",
+    "h5p:prepare": "node scripts/quiz-runtime.mjs",
     "posth5p:prepare": "node scripts/media-reader.mjs prepare",
     "prestart": "npm run check:toolchain && npm run h5p:prepare",
     "start": "myst start",

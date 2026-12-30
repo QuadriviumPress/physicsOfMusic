@@ -10,7 +10,8 @@ the directory shipped verbatim to readers.
 ```
 h5p/
   embed.html       generic loader: reads ?id=<content-id> from its own URL
-  libraries/        catalog of unpacked H5P content-type libraries
+  runtime-v1.zip    pinned offline catalog of 16 runtime libraries
+  libraries/        optional additional unpacked libraries
   packages/         optional standard .h5p packages, named <content-id>.h5p
   content/
     <id>/
@@ -38,14 +39,12 @@ to a fixed set of content types: adding an activity automatically expands the
 generated library union. Each library is still emitted once and shared by every
 activity, rather than being duplicated inside every `content/<id>/`.
 
-The fifteen chapter review carousels are generated together so their five
-question styles, interface text, and dependency metadata stay consistent. Edit
-their source in `scripts/generate-h5p-quizzes.mjs`, then run
-`npm run h5p:generate`. The generated `content/ch01-chapter-review/` through
-`content/ch15-chapter-review/` folders are committed authoring inputs. A
-question may carry a chapter figure from `images/`: name it with the generator's
-`image()` helper and the writer copies the file into the activity and adds the
-`H5P.Image` dependency by itself.
+Edit chapter reviews in `scripts/generate-h5p-quizzes.mjs`. Run
+`npm run h5p:generate` to refresh preview files under
+`.generated/reviews/`. The check reads the question definitions and figure inputs.
+Preparation builds fresh activities directly from the generator and the
+checksum-verified runtime archive. Keep handwritten activities under
+`h5p/content/` with IDs distinct from generated reviews.
 
 The browser also loads libraries on demand from each activity's metadata; it
 does not download the whole generated catalog. The `{h5p}` iframe is marked for
@@ -95,7 +94,7 @@ small hand-authored questions and readable diffs:
 
    Dependencies do not have to be flattened: the packager follows dependency
    declarations in each selected library's `library.json`. They do have to be
-   available either in `libraries/` or inside one of the `.h5p` packages.
+   available in `runtime-v1.zip`, in `libraries/` or inside a `.h5p` package.
 
 3. Create `content/<id>/content/content.json`:
 
@@ -136,7 +135,7 @@ small hand-authored questions and readable diffs:
 ## Where the vendored code came from
 
 - `npm run h5p:prepare` stages the locked h5p-standalone distribution. Bindery manages embed.html and overrides.css.
-- The libraries currently in `libraries/` were fetched with the official
+- The libraries packaged in `runtime-v1.zip` were fetched with the official
   [`h5p-cli`](https://github.com/h5p/h5p-cli) toolkit, which clones each
   content type and its dependencies straight from the `h5p` GitHub
   organization (`h5p core && h5p setup h5p-multi-choice`). Standard `.h5p`
