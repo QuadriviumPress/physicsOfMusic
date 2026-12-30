@@ -42,7 +42,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch14-copenhagen-concert-hall.jpg
+```{figure} ../images/open/ch14-copenhagen-concert-hall.avif
 :label: fig:ch14-open-hall
 :alt: A wide interior view of a concert hall from a high balcony, looking down on an orchestra performing on a central stage surrounded on all sides by tiered seating full of listeners.
 

@@ -42,7 +42,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch12-timpani-kettle-drums.jpg
+```{figure} ../images/open/ch12-timpani-kettle-drums.avif
 :label: fig:ch12-open-timpani
 :alt: A pair of ornate silver kettle drums with their bowls, membranes, and tensioning screws visible.
 

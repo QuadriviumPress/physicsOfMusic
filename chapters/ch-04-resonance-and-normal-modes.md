@@ -41,7 +41,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch04-guitar-strings-vibrating.jpg
+```{figure} ../images/open/ch04-guitar-strings-vibrating.avif
 :label: fig:ch04-open-guitar
 :alt: An extreme close-up of six guitar strings caught mid-vibration, each blurred into a wide band whose width traces the string's actual oscillation envelope.
 

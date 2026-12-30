@@ -43,7 +43,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch09-horn-violin.jpg
+```{figure} ../images/open/ch09-horn-violin.avif
 :label: fig:ch09-open-horn-violin
 :alt: A historical horn-violin with a horn-shaped resonator.
 

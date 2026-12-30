@@ -18,5 +18,6 @@
     "audio-player.html"
   ],
   "maxWebBytes": 49000000,
-  "maxExportBytes": 150000000
+  "maxExportBytes": 150000000,
+  "themeColor": "#1164aa"
 }

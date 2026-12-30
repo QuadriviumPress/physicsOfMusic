@@ -239,7 +239,7 @@ You can find the nodes of a guitar string by touching it very lightly at various
 
 ## Standing Waves on a String
 
-```{figure} ../images/open/ch03-chladni-figures.jpg
+```{figure} ../images/open/ch03-chladni-figures.avif
 :label: fig:ch03-open-chladni-pattern
 :alt: Sand gathered into a branching Chladni pattern on a vibrating surface.
 

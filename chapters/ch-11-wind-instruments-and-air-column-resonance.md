@@ -42,7 +42,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch11-clarinet.jpg
+```{figure} ../images/open/ch11-clarinet.avif
 :label: fig:ch11-open-clarinet
 :alt: A clarinet with its component parts labeled.
 
@@ -171,7 +171,7 @@ This is not a refinement to be mentioned and forgotten. An organ builder cutting
 
 ## The Air Jet
 
-```{figure} ../images/open/ch11-recorders-set.jpg
+```{figure} ../images/open/ch11-recorders-set.avif
 :label: fig:ch11-open-flutes
 :alt: Five recorders of different sizes, from sopranino to bass, arranged in a row beside a ruler for scale.
 
@@ -305,7 +305,7 @@ Resonances 2 through 8 of a fixed tube, the complete vocabulary of a valveless b
 
 ## Changing the Length
 
-```{figure} ../images/open/ch11-flute-met.jpg
+```{figure} ../images/open/ch11-flute-met.avif
 :label: fig:ch11-open-flute-met
 :alt: A historical transverse flute photographed in a museum collection.
 

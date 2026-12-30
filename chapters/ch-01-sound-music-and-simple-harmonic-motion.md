@@ -47,7 +47,7 @@ Those four observations contain most of what this chapter is about. Something ha
 
 This book is about the physics that connects those facts, and it begins at the beginning: with what sound is, and with the particular kind of motion that musical sources almost always turn out to be doing. That motion is **simple harmonic motion**. Everything later, from the string and air column to the drumhead, vocal folds, microphone diaphragm, and basilar membrane inside your ear, either does it or is built from things that do.
 
-```{figure} ../images/open/ch01-tuning-fork.jpg
+```{figure} ../images/open/ch01-tuning-fork.avif
 :label: fig:ch01-open-tuning-fork
 :alt: A tuning fork resting on a page of sheet music.
 
@@ -118,7 +118,7 @@ The Royal Institution pumps the air from a bell jar while a bell continues to vi
 
 ## From Sound to Music: Four Attributes
 
-```{figure} ../images/open/ch01-django-reinhardt.jpg
+```{figure} ../images/open/ch01-django-reinhardt.avif
 :label: fig:ch01-open-guitarist
 :alt: Django Reinhardt playing a guitar.
 

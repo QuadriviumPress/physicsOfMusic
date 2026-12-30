@@ -42,7 +42,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch07-concert-hall-interior.jpg
+```{figure} ../images/open/ch07-concert-hall-interior.avif
 :label: fig:ch07-open-hall
 :alt: An orchestra performing on stage in a concert hall, seen from above, with the hall's balconies and a full audience surrounding it.
 

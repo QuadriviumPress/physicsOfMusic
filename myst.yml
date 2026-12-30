@@ -247,3 +247,10 @@ site:
     # Hides the static simulation screenshots and audio fallbacks on screen and
     # swaps them back in for print; see myst-media/simulation.mjs, node_modules/@quadriviumpress/myst-media/audio.mjs.
     style: css/custom.css
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/physicsOfMusic/issues/new?labels=correction

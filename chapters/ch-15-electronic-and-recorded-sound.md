@@ -44,7 +44,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch15-microphone-studio.jpg
+```{figure} ../images/open/ch15-microphone-studio.avif
 :label: fig:ch15-open-microphone
 :alt: A close-up photograph of a condenser microphone on a stand in a recording studio.
 

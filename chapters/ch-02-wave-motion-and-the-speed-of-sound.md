@@ -41,7 +41,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch02-tuning-fork-history.jpg
+```{figure} ../images/open/ch02-tuning-fork-history.avif
 :label: fig:ch02-open-tuning-fork
 :alt: A historical illustration of a tuning fork producing visible sound vibrations.
 

@@ -42,7 +42,7 @@ By the end of this chapter, you should be able to:
 
 ### Introduction
 
-```{figure} ../images/open/ch10-violin-antonius.jpg
+```{figure} ../images/open/ch10-violin-antonius.avif
 :label: fig:ch10-open-violin
 :alt: The front of a violin photographed against a neutral background, showing the body, f-holes, bridge, strings, and scroll.
 
@@ -284,7 +284,7 @@ It is also why the argument is hard to settle. [Chapter 4](#ch-resonance)'s trad
 
 ## The Violin Family
 
-```{figure} ../images/open/ch10-violin-smithsonian.jpg
+```{figure} ../images/open/ch10-violin-smithsonian.avif
 :label: fig:ch10-open-violin-smithsonian
 :alt: A violin and bow displayed in a museum collection.
 :width: 40%
@@ -318,7 +318,7 @@ The **wolf note** is a defect rather than a feature. If a strongly radiating bod
 
 ## The Piano
 
-```{figure} ../images/open/ch10-piano-cristofori.jpg
+```{figure} ../images/open/ch10-piano-cristofori.avif
 :label: fig:ch10-open-piano-cristofori
 :alt: An early grand piano photographed in a museum collection, its lid raised to show the case and legs.
 
