@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Does an air molecule travel all the way from a loudspeaker to your ear with a sound wave?
+:class: dropdown qp-review qp-chapter
+
+It oscillates near its equilibrium position while the disturbance propagates.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

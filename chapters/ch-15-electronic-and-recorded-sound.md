@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} What is the Nyquist frequency for a sample rate of 48 kHz?
+:class: dropdown qp-review qp-chapter
+
+Half the sampling rate, or 24 kHz. Frequencies above it can alias into the recorded band.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

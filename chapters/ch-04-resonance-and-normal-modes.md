@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Why does a lightly damped resonator respond strongly near its natural frequency?
+:class: dropdown qp-review qp-chapter
+
+The driving force can supply energy repeatedly in phase with the motion while losses remain small.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

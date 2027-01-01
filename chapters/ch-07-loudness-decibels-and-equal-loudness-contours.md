@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} How many decibels does a tenfold increase in sound intensity add?
+:class: dropdown qp-review qp-chapter
+
+Ten decibels, because the intensity level uses ten times the base-ten logarithm of the ratio.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

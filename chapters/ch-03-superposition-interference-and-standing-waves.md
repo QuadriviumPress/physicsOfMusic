@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Can two sound waves cancel at one location yet reinforce at another?
+:class: dropdown qp-review qp-chapter
+
+Yes. Different path lengths change their relative phase from point to point.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

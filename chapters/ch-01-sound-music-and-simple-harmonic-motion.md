@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} What does a microphone detect when a sound travels past it?
+:class: dropdown qp-review qp-chapter
+
+Its diaphragm responds to local pressure variations as the wave passes.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

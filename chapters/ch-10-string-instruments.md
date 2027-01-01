@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} What happens to the fundamental when the vibrating length of a string halves at fixed tension and linear density?
+:class: dropdown qp-review qp-chapter
+
+It doubles. The wave speed stays fixed and the fundamental wavelength halves.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Can two periodic sounds have the same fundamental and different wave shapes?
+:class: dropdown qp-review qp-chapter
+
+Yes. Changing harmonic amplitudes or relative phases changes the waveform.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

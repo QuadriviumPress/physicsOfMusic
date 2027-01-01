@@ -33,6 +33,34 @@ Begin with [Sound, Music, and Simple Harmonic Motion](chapters/ch-01-sound-music
 Predict what you will hear before playing each example. Use Check Your
 Understanding to test your predictions, then try the end-of-chapter problems.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} A tone doubles in frequency while sound speed stays fixed. What happens to its wavelength?
+:class: dropdown qp-review
+
+The wavelength halves. Twice as many cycles must fit into the same distance traveled in one second.
+
+[Review wave motion](chapters/ch-02-wave-motion-and-the-speed-of-sound.md)
+```
+
+```{admonition} Why can two instruments playing the same pitch sound different?
+:class: dropdown qp-review
+
+They can share a fundamental frequency while distributing energy differently among harmonics. The onset and decay of the sound also shape its timbre.
+
+[Review timbre](chapters/ch-05-fourier-analysis-harmonics-and-timbre.md)
+```
+
+```{admonition} How many beats per second do you hear from steady tones at 440 and 443 Hz?
+:class: dropdown qp-review
+
+Three. The relative phase advances through three complete cycles each second, bringing the waves back into alignment three times.
+
+[Review beats](chapters/ch-08-pitch-beats-consonance-and-dissonance.md)
+```
+
 ## Contents
 
 :::{toc}

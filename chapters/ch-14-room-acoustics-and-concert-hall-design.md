@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Why does a full auditorium often sound less reverberant than an empty one?
+:class: dropdown qp-review qp-chapter
+
+People and clothing absorb energy that would otherwise persist through multiple reflections.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

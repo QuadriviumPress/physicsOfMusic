@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Why are equal steps in equal temperament frequency ratios rather than equal frequency differences?
+:class: dropdown qp-review qp-chapter
+
+Equal ratios compound to the same octave doubling regardless of starting frequency.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

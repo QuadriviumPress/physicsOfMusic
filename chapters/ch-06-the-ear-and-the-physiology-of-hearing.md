@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Where do high frequencies produce their strongest response along the basilar membrane?
+:class: dropdown qp-review qp-chapter
+
+Near the stiff base of the cochlea. Lower frequencies peak farther toward the apex.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Where is the displacement node in a pipe closed at one end?
+:class: dropdown qp-review qp-chapter
+
+At the closed end, where air cannot move through the wall.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

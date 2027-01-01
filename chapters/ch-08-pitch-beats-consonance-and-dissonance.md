@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} What happens to beats as two steady tones approach the same frequency?
+:class: dropdown qp-review qp-chapter
+
+They slow down because their rate equals the absolute frequency difference.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} Must the modes of a circular drumhead be integer multiples of the lowest frequency?
+:class: dropdown qp-review qp-chapter
+
+No. The two-dimensional boundary permits mode frequencies outside a harmonic series.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:

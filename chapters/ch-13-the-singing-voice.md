@@ -26,6 +26,12 @@ exports:
 
 +++
 
+```{admonition} How can a singer change vowels while maintaining one pitch?
+:class: dropdown qp-review qp-chapter
+
+Changing vocal tract shape shifts resonances while vocal fold vibration can keep the same fundamental.
+```
+
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
