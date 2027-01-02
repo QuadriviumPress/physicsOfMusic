@@ -37,6 +37,8 @@ Begin with [Sound, Music, and Simple Harmonic Motion](chapters/ch-01-sound-music
 Predict what you will hear before playing each example. Use Check Your
 Understanding to test your predictions, then try the end-of-chapter problems.
 
+**Worked examples** · [Identifying a harmonic](chapters/ch-05-fourier-analysis-harmonics-and-timbre.md#worked-05) · [Tuning by beats](chapters/ch-08-pitch-beats-consonance-and-dissonance.md#worked-08) · [Dividing an octave](chapters/ch-09-musical-scales-and-tuning-systems.md#worked-09)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

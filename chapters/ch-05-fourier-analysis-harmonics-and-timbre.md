@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Learning objectives](#study-check-05-learning) · [Summary](#review-05-summary) · [Check your understanding](#review-05-check) · [Conceptual questions](#review-05-questions) · [Problems](#review-05-problems) · [Before you move on](#check-05)
+[Learning objectives](#study-check-05-learning) · [Summary](#review-05-summary) · [Check your understanding](#review-05-check) · [Conceptual questions](#review-05-questions) · [Problems](#review-05-problems) · [Identifying a harmonic](#worked-05) · [Before you move on](#check-05)
 
 +++
 
@@ -804,6 +804,27 @@ Therefore, what is missing from the sterile tone is precisely everything Fourier
 
 Therefore, the filter has changed the timbre substantially while leaving the pitch exactly where it was: a clean separation of the two attributes, and the basic operation of subtractive synthesis ([Chapter 15](#ch-electronic-and-recorded-sound)).
 :::
+
+(worked-05)=
+## Identifying a harmonic
+
+**Quick reference** — For a periodic tone with fundamental $f_0$, harmonic $n$ lies at $nf_0$.
+
+```{admonition} Worked example
+**Problem** — A tone has a 150 Hz fundamental. Which harmonic lies at 600 Hz?
+
+**Strategy** — Divide the spectral frequency by the fundamental.
+
+**Solution** — The ratio $600/150=4$ identifies the fourth harmonic.
+
+**Check** — The adjacent harmonics are 450 and 750 Hz, each 150 Hz away.
+```
+
+```{warning} Common mistake
+The fundamental is the first harmonic. In a complete harmonic series the first overtone is the second harmonic.
+```
+
+**Explore further** — See [the harmonic series](https://quadriviumpress.com/understandingMusicTheory/ch-27-harmonic-series-i-timbre-and-octaves/) in *Understanding Music Theory*.
 
 (check-05)=
 ## Before you move on

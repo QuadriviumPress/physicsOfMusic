@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Learning objectives](#study-check-08-learning) · [Summary](#review-08-summary) · [Check your understanding](#review-08-check) · [Conceptual questions](#review-08-questions) · [Problems](#review-08-problems) · [Before you move on](#check-08)
+[Learning objectives](#study-check-08-learning) · [Summary](#review-08-summary) · [Check your understanding](#review-08-check) · [Conceptual questions](#review-08-questions) · [Problems](#review-08-problems) · [Tuning by beats](#worked-08) · [Before you move on](#check-08)
 
 +++
 
@@ -755,6 +755,27 @@ So not only are there no coincidences, there is at least one actively clashing p
 
 Therefore, the intervals that are consonant on this instrument are not the Western ones, and a scale built for it would not be the Western scale. Which is, of course, what gamelan tuning actually is.
 :::
+
+(worked-08)=
+## Tuning by beats
+
+**Quick reference** — Two nearby steady frequencies produce a beat rate $f_b=\lvert f_1-f_2\rvert$.
+
+```{admonition} Worked example
+**Problem** — A string beats three times a second against 440 Hz. Slightly tightening the string slows the beats. Where did it start?
+
+**Strategy** — Find both possible frequencies and use the direction of the change.
+
+**Solution** — The candidates are 437 and 443 Hz. Raising the pitch brought it closer to 440 Hz, so it started at 437 Hz.
+
+**Check** — Raising 437 to 438 Hz would reduce the rate to two beats per second.
+```
+
+```{warning} Common mistake
+Beat rate alone gives the size of the mismatch. It leaves the direction undetermined.
+```
+
+**Explore further** — See [superposition of normal modes](https://quadriviumpress.com/physicsOfWaves/ch-03-normal-modes/) in *The Physics of Waves*.
 
 (check-08)=
 ## Before you move on

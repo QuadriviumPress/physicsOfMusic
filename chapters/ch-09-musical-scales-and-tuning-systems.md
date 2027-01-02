@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Learning objectives](#study-check-09-learning) · [Summary](#review-09-summary) · [Check your understanding](#review-09-check) · [Conceptual questions](#review-09-questions) · [Problems](#review-09-problems) · [Before you move on](#check-09)
+[Learning objectives](#study-check-09-learning) · [Summary](#review-09-summary) · [Check your understanding](#review-09-check) · [Conceptual questions](#review-09-questions) · [Problems](#review-09-problems) · [Dividing an octave](#worked-09) · [Before you move on](#check-09)
 
 +++
 
@@ -884,6 +884,27 @@ Therefore this octave is stretched by one cent. That is small, but it *accumulat
 
 Therefore the compromise falls entirely on the flexible players, which is the general rule whenever fixed and flexible instruments play together, and one reason string players often describe playing with piano as harmonically constraining.
 :::
+
+(worked-09)=
+## Dividing an octave
+
+**Quick reference** — In twelve-tone equal temperament, $n$ semitones multiply frequency by $2^{n/12}$.
+
+```{admonition} Worked example
+**Problem** — What frequency lies six equal semitones above 220 Hz?
+
+**Strategy** — Use half the exponent for a whole octave.
+
+**Solution** — The frequency is $220\sqrt{2}\approx311.1$ Hz.
+
+**Check** — Multiplying by the same ratio again reaches 440 Hz.
+```
+
+```{warning} Common mistake
+The arithmetic midpoint of 220 and 440 Hz gives unequal ratios on the two sides. Equal intervals require equal ratios.
+```
+
+**Explore further** — See [tuning systems](https://quadriviumpress.com/understandingMusicTheory/ch-44-tuning-systems/) in *Understanding Music Theory*.
 
 (check-09)=
 ## Before you move on
