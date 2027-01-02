@@ -10,8 +10,8 @@ images/<id>.svg     its waveform and spectrum
 ```
 
 `node_modules/@quadriviumpress/myst-media/audio.mjs` defaults to exactly that pair, so a single-clip
-`` ```{audio} <id> `` directive needs no options. Both are committed, because
-the Pages build runs `myst build --html` and has no Python.
+`` ```{audio} <id> `` directive needs no options. Commit both files
+so the Pages build can publish them together.
 
 ## Regenerating
 

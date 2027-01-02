@@ -1,9 +1,8 @@
 # Figure generation
 
 Figures are generated with matplotlib and written as SVG into
-[`../../images/`](../../images/). The rendered SVGs are **committed**, because
-the GitHub Pages workflow runs `myst build --html` only — there is no Python
-available at build time.
+[`../../images/`](../../images/). The rendered SVGs are **committed**
+for use by `npm run deploy`.
 
 Staff notation is generated separately, by VexFlow; see
 [`../render-notation.mjs`](../render-notation.mjs) and

@@ -56,8 +56,8 @@ the running text will be asked to move it back.
 
 ## Generated assets
 
-Three generators write files that are committed, because the Pages build runs
-`myst build --html` and has nothing else available:
+The Pages build uses committed figures, audio and notation. Run the relevant
+generators and checks before committing changes to their inputs.
 
 ```bash
 python3 -m pip install -r requirements-figures.txt
