@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-06-summary) · [Check your understanding](#review-06-check) · [Conceptual questions](#review-06-questions) · [Problems](#review-06-problems)
+[Learning objectives](#study-check-06-learning) · [Summary](#review-06-summary) · [Check your understanding](#review-06-check) · [Conceptual questions](#review-06-questions) · [Problems](#review-06-problems) · [Before you move on](#check-06)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 Near the stiff base of the cochlea. Lower frequencies peak farther toward the apex.
 ```
 
+(study-check-06-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -724,3 +725,10 @@ Therefore, the foam plug offers more attenuation but destroys the information th
 
 Therefore, masking is asymmetric, and the remedy is to attend to the masker rather than the masked. Mixing engineers talk about "making space" by cutting rather than boosting for exactly this reason: it is the asymmetry the traveling wave predicts.
 :::
+
+(check-06)=
+## Before you move on
+
+Trace a pressure variation from the ear canal to the cochlea.
+
+Next · [Loudness, Decibels, and Equal-Loudness Contours](ch-07-loudness-decibels-and-equal-loudness-contours.md)

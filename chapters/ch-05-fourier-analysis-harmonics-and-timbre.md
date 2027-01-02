@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-05-summary) · [Check your understanding](#review-05-check) · [Conceptual questions](#review-05-questions) · [Problems](#review-05-problems)
+[Learning objectives](#study-check-05-learning) · [Summary](#review-05-summary) · [Check your understanding](#review-05-check) · [Conceptual questions](#review-05-questions) · [Problems](#review-05-problems) · [Before you move on](#check-05)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 Yes. Changing harmonic amplitudes or relative phases changes the waveform.
 ```
 
+(study-check-05-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -191,6 +192,7 @@ A vibrating string has modes at $nf_1$ because of its boundary conditions ([Chap
 
 This works in reverse too, and it is the key to [Chapter 8](#ch-pitch-and-consonance). When the ear encounters a set of partials at $200$, $300$, $400$, $500$ Hz, it can infer that the waveform repeats $100$ times a second, and it reports a pitch of $100$ Hz, whether or not any energy is present at $100$ Hz at all.
 
+(quick-review-2)=
 ## Spectrum and Timbre
 
 ### The Same Pitch, Different Sounds
@@ -802,3 +804,10 @@ Therefore, what is missing from the sterile tone is precisely everything Fourier
 
 Therefore, the filter has changed the timbre substantially while leaving the pitch exactly where it was: a clean separation of the two attributes, and the basic operation of subtractive synthesis ([Chapter 15](#ch-electronic-and-recorded-sound)).
 :::
+
+(check-05)=
+## Before you move on
+
+How could you change the timbre of a tone without changing its fundamental frequency?
+
+Next · [The Ear and the Physiology of Hearing](ch-06-the-ear-and-the-physiology-of-hearing.md)

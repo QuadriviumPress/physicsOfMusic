@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-13-summary) · [Check your understanding](#review-13-check) · [Conceptual questions](#review-13-questions) · [Problems](#review-13-problems)
+[Learning objectives](#study-check-13-learning) · [Summary](#review-13-summary) · [Check your understanding](#review-13-check) · [Conceptual questions](#review-13-questions) · [Problems](#review-13-problems) · [Before you move on](#check-13)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 Changing vocal tract shape shifts resonances while vocal fold vibration can keep the same fundamental.
 ```
 
+(study-check-13-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -685,3 +686,10 @@ A fourth worth adding is **amplitude variation**: real speech varies in level co
 
 Therefore what is missing is again everything the steady-state model leaves out, which is the same conclusion [Chapter 5](#ch-fourier-and-timbre) reached about synthesized instruments, and for the same reason.
 :::
+
+(check-13)=
+## Before you move on
+
+How can a singer change vowels while sustaining one pitch?
+
+Next · [Room Acoustics and Concert-Hall Design](ch-14-room-acoustics-and-concert-hall-design.md)

@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-11-summary) · [Check your understanding](#review-11-check) · [Conceptual questions](#review-11-questions) · [Problems](#review-11-problems)
+[Learning objectives](#study-check-11-learning) · [Summary](#review-11-summary) · [Check your understanding](#review-11-check) · [Conceptual questions](#review-11-questions) · [Problems](#review-11-problems) · [Before you move on](#check-11)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 At the closed end, where air cannot move through the wall.
 ```
 
+(study-check-11-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -759,3 +760,10 @@ Therefore the flute goes $40$ cents flat and needs about $15$ mm of head-joint a
 
 (c) [Chapter 9](#ch-scales-and-tuning) divided instruments into fixed-pitch and flexible-pitch, and noted that the compromise always falls on the flexible ones. A trombone is fully flexible and belongs with the strings and voices. A valved trumpet is *partly* fixed, which puts it in an awkward middle position: flexible enough to be expected to adjust, constrained enough that adjusting is work.
 :::
+
+(check-11)=
+## Before you move on
+
+How do the boundary conditions differ at open and closed pipe ends?
+
+Next · [Percussion: Membranes, Bars, and Plates](ch-12-percussion-membranes-bars-and-plates.md)

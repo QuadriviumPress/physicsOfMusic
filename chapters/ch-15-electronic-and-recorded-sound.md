@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-15-summary) · [Check your understanding](#review-15-check) · [Conceptual questions](#review-15-questions) · [Problems](#review-15-problems)
+[Learning objectives](#study-check-15-learning) · [Summary](#review-15-summary) · [Check your understanding](#review-15-check) · [Conceptual questions](#review-15-questions) · [Problems](#review-15-problems) · [Before you move on](#check-15)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 Half the sampling rate, or 24 kHz. Frequencies above it can alias into the recorded band.
 ```
 
+(study-check-15-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -786,3 +787,8 @@ The note's *duration* also scales, so the shifted note decays twice as fast, whi
 
 Therefore good samplers record many notes across the range, at several dynamic levels, and cross-fade between them. A convincing sampled piano therefore runs to many gigabytes.
 :::
+
+(check-15)=
+## Before you move on
+
+What happens when a recording samples a tone at less than twice its frequency?

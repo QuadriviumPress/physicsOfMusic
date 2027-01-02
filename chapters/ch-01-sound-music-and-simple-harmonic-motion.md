@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-01-summary) · [Check your understanding](#review-01-check) · [Conceptual questions](#review-01-questions) · [Problems](#review-01-problems)
+[Learning objectives](#study-check-01-learning) · [Summary](#review-01-summary) · [Check your understanding](#review-01-check) · [Conceptual questions](#review-01-questions) · [Problems](#review-01-problems) · [Before you move on](#check-01)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 Its diaphragm responds to local pressure variations as the wave passes.
 ```
 
+(study-check-01-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -798,3 +799,10 @@ Therefore, the student's picture is wrong in both magnitude and kind. What trave
 
 (d) Part (a). The independence of frequency from amplitude is exactly what guarantees that a string struck harder sounds the same note, only louder. Were it otherwise, the instrument would go out of tune with every change of dynamic, and fixed-pitch instruments could not exist.
 :::
+
+(check-01)=
+## Before you move on
+
+Sketch displacement and velocity over one cycle and mark their peaks.
+
+Next · [Wave Motion and the Speed of Sound](ch-02-wave-motion-and-the-speed-of-sound.md)

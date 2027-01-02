@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-14-summary) · [Check your understanding](#review-14-check) · [Conceptual questions](#review-14-questions) · [Problems](#review-14-problems)
+[Learning objectives](#study-check-14-learning) · [Summary](#review-14-summary) · [Check your understanding](#review-14-check) · [Conceptual questions](#review-14-questions) · [Problems](#review-14-problems) · [Before you move on](#check-14)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 People and clothing absorb energy that would otherwise persist through multiple reflections.
 ```
 
+(study-check-14-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -738,3 +739,10 @@ $$
 
 Therefore the required change is large, and a hall that does both well is a genuinely difficult and expensive building. Most venues therefore choose one purpose and accept being mediocre at the other.
 :::
+
+(check-14)=
+## Before you move on
+
+How would adding absorbent material affect reverberation time?
+
+Next · [Electronic and Recorded Sound](ch-15-electronic-and-recorded-sound.md)

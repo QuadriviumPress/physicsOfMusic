@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-02-summary) · [Check your understanding](#review-02-check) · [Conceptual questions](#review-02-questions) · [Problems](#review-02-problems)
+[Learning objectives](#study-check-02-learning) · [Summary](#review-02-summary) · [Check your understanding](#review-02-check) · [Conceptual questions](#review-02-questions) · [Problems](#review-02-problems) · [Before you move on](#check-02)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 It oscillates near its equilibrium position while the disturbance propagates.
 ```
 
+(study-check-02-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -104,6 +105,7 @@ A handclap is a pulse. A sung note is a periodic wave. Musically the periodic ca
 The National STEM Center's tabletop wave machine makes propagation visible: each element moves locally while the disturbance and its energy travel along the machine. Reflections and changes of medium can be seen without following an individual piece of matter down the line.
 ```
 
+(quick-review-1)=
 ## Wavelength, Frequency, and Wave Speed
 
 ### The Relation $v = f\lambda$
@@ -793,3 +795,10 @@ $$
 
 Therefore, the pitch swings about $\pm36$ cents at $6.6$ Hz: a wide, fast vibrato, which together with the accompanying loudness modulation is the characteristic Leslie swirl.
 :::
+
+(check-02)=
+## Before you move on
+
+How far does a sound wave travel in one period?
+
+Next · [Superposition, Interference, and Standing Waves](ch-03-superposition-interference-and-standing-waves.md)

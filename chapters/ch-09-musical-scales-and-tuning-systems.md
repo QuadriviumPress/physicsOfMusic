@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-09-summary) · [Check your understanding](#review-09-check) · [Conceptual questions](#review-09-questions) · [Problems](#review-09-problems)
+[Learning objectives](#study-check-09-learning) · [Summary](#review-09-summary) · [Check your understanding](#review-09-check) · [Conceptual questions](#review-09-questions) · [Problems](#review-09-problems) · [Before you move on](#check-09)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 Equal ratios compound to the same octave doubling regardless of starting frequency.
 ```
 
+(study-check-09-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -883,3 +884,10 @@ Therefore this octave is stretched by one cent. That is small, but it *accumulat
 
 Therefore the compromise falls entirely on the flexible players, which is the general rule whenever fixed and flexible instruments play together, and one reason string players often describe playing with piano as harmonically constraining.
 :::
+
+(check-09)=
+## Before you move on
+
+Why do equal frequency ratios correspond to equal musical intervals?
+
+Next · [String Instruments: Guitar, Violin, and Piano](ch-10-string-instruments.md)

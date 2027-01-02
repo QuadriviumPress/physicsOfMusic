@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-10-summary) · [Check your understanding](#review-10-check) · [Conceptual questions](#review-10-questions) · [Problems](#review-10-problems)
+[Learning objectives](#study-check-10-learning) · [Summary](#review-10-summary) · [Check your understanding](#review-10-check) · [Conceptual questions](#review-10-questions) · [Problems](#review-10-problems) · [Before you move on](#check-10)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 It doubles. The wave speed stays fixed and the fundamental wavelength halves.
 ```
 
+(study-check-10-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -734,3 +735,10 @@ Second, tuners do not only match 2nd partials. Fifths, fourths, and double octav
 
 Therefore the single-partial calculation gives the right mechanism and the wrong magnitude, so the figure plots a measured curve rather than a computed one.
 :::
+
+(check-10)=
+## Before you move on
+
+Which string properties can you change to lower the fundamental frequency?
+
+Next · [Wind Instruments and Air-Column Resonance](ch-11-wind-instruments-and-air-column-resonance.md)

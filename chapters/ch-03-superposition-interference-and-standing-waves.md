@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-03-summary) · [Check your understanding](#review-03-check) · [Conceptual questions](#review-03-questions) · [Problems](#review-03-problems)
+[Learning objectives](#study-check-03-learning) · [Summary](#review-03-summary) · [Check your understanding](#review-03-check) · [Conceptual questions](#review-03-questions) · [Problems](#review-03-problems) · [Before you move on](#check-03)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 Yes. Different path lengths change their relative phase from point to point.
 ```
 
+(study-check-03-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -794,3 +795,10 @@ $$
 
 Therefore, ignoring the correction would put the pipe more than two semitones sharp of where it actually sounds. For a tube this wide relative to its length, the end correction is not a refinement, it dominates any attempt to predict the pitch.
 :::
+
+(check-03)=
+## Before you move on
+
+What happens after two pulses of opposite sign pass through each other?
+
+Next · [Resonance and Normal Modes](ch-04-resonance-and-normal-modes.md)

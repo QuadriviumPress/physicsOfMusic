@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-12-summary) · [Check your understanding](#review-12-check) · [Conceptual questions](#review-12-questions) · [Problems](#review-12-problems)
+[Learning objectives](#study-check-12-learning) · [Summary](#review-12-summary) · [Check your understanding](#review-12-check) · [Conceptual questions](#review-12-questions) · [Problems](#review-12-problems) · [Before you move on](#check-12)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 No. The two-dimensional boundary permits mode frequencies outside a harmonic series.
 ```
 
+(study-check-12-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -707,3 +708,10 @@ $$
 
 Therefore tubular bells are a case where the *musical* fact and the *acoustic* fact genuinely differ, and the musical fact is the one everyone acts on. It is the same situation as the brass pedal tone in [Chapter 11](#ch-wind-instruments) and the organ's resultant stop in [Chapter 8](#ch-pitch-and-consonance).
 :::
+
+(check-12)=
+## Before you move on
+
+Why might a drum’s overtones depart from a harmonic series?
+
+Next · [The Singing Voice](ch-13-the-singing-voice.md)

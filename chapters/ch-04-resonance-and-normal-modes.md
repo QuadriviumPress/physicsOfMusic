@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-04-summary) · [Check your understanding](#review-04-check) · [Conceptual questions](#review-04-questions) · [Problems](#review-04-problems)
+[Learning objectives](#study-check-04-learning) · [Summary](#review-04-summary) · [Check your understanding](#review-04-check) · [Conceptual questions](#review-04-questions) · [Problems](#review-04-problems) · [Before you move on](#check-04)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 The driving force can supply energy repeatedly in phase with the motion while losses remain small.
 ```
 
+(study-check-04-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -777,3 +778,10 @@ Therefore, the same string can be made mellow or brilliant by nothing more than 
 
 Therefore, the trade-off of §4.3 appears directly as a design decision: bracing for evenness and volume means accepting a shorter sustain, and bracing for sustain means accepting an uneven instrument.
 :::
+
+(check-04)=
+## Before you move on
+
+Draw two allowed modes for a string fixed at both ends.
+
+Next · [Fourier Analysis, Harmonics, and Timbre](ch-05-fourier-analysis-harmonics-and-timbre.md)

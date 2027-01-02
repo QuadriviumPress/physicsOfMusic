@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-07-summary) · [Check your understanding](#review-07-check) · [Conceptual questions](#review-07-questions) · [Problems](#review-07-problems)
+[Learning objectives](#study-check-07-learning) · [Summary](#review-07-summary) · [Check your understanding](#review-07-check) · [Conceptual questions](#review-07-questions) · [Problems](#review-07-problems) · [Before you move on](#check-07)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 Ten decibels, because the intensity level uses ten times the base-ten logarithm of the ratio.
 ```
 
+(study-check-07-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -768,3 +769,10 @@ The signal-to-noise ratio, however, falls to $58 - 42 = 16$ dB.
 
 Therefore, the audience has not made the hall measurably louder but has removed $12$ dB of the flutist's headroom. The quietest passages the player could previously shape are now within a few decibels of the noise floor and cease to be audible as music. Halls are built with such low background-noise specifications for that reason, and a *pianissimo* is the first thing a noisy audience destroys.
 :::
+
+(check-07)=
+## Before you move on
+
+How does the sound level change when intensity increases tenfold?
+
+Next · [Pitch, Beats, Consonance, and Dissonance](ch-08-pitch-beats-consonance-and-dissonance.md)

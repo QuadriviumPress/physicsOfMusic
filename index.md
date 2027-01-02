@@ -27,6 +27,10 @@ thing it is about.
 
 +++ { "tags": ["no-pdf"] }
 
+## Who this book is for
+
+Musicians and physics students can use this book to connect what they hear with the motion of strings, air, and instruments. Basic algebra and graph reading will help you compare frequencies and interpret spectra.
+
 ## Start reading
 
 Begin with [Sound, Music, and Simple Harmonic Motion](chapters/ch-01-sound-music-and-simple-harmonic-motion.md).
@@ -42,7 +46,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 The wavelength halves. Twice as many cycles must fit into the same distance traveled in one second.
 
-[Review wave motion](chapters/ch-02-wave-motion-and-the-speed-of-sound.md)
+[Review wavelength and frequency](chapters/ch-02-wave-motion-and-the-speed-of-sound.md#quick-review-1)
 ```
 
 ```{admonition} Why can two instruments playing the same pitch sound different?
@@ -50,7 +54,7 @@ The wavelength halves. Twice as many cycles must fit into the same distance trav
 
 They can share a fundamental frequency while distributing energy differently among harmonics. The onset and decay of the sound also shape its timbre.
 
-[Review timbre](chapters/ch-05-fourier-analysis-harmonics-and-timbre.md)
+[Review spectrum and timbre](chapters/ch-05-fourier-analysis-harmonics-and-timbre.md#quick-review-2)
 ```
 
 ```{admonition} How many beats per second do you hear from steady tones at 440 and 443 Hz?
@@ -58,7 +62,7 @@ They can share a fundamental frequency while distributing energy differently amo
 
 Three. The relative phase advances through three complete cycles each second, bringing the waves back into alignment three times.
 
-[Review beats](chapters/ch-08-pitch-beats-consonance-and-dissonance.md)
+[Review the beat equation](chapters/ch-08-pitch-beats-consonance-and-dissonance.md#quick-review-3)
 ```
 
 ## Contents

@@ -22,7 +22,7 @@ exports:
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-08-summary) · [Check your understanding](#review-08-check) · [Conceptual questions](#review-08-questions) · [Problems](#review-08-problems)
+[Learning objectives](#study-check-08-learning) · [Summary](#review-08-summary) · [Check your understanding](#review-08-check) · [Conceptual questions](#review-08-questions) · [Problems](#review-08-problems) · [Before you move on](#check-08)
 
 +++
 
@@ -32,6 +32,7 @@ exports:
 They slow down because their rate equals the absolute frequency difference.
 ```
 
+(study-check-08-learning)=
 ### Learning Objectives
 
 By the end of this chapter, you should be able to:
@@ -110,6 +111,7 @@ Two nearby tones, and their sum, slowed down here so the beat is visible — rea
 
 The reason is superposition ([Chapter 3](#ch-superposition)) in time rather than in space. Two tones at $220$ and $223$ Hz start in step, but the second completes three more cycles per second, so after a sixth of a second it is half a cycle ahead and they cancel; after a third of a second it is a full cycle ahead and they reinforce again.
 
+(quick-review-3)=
 ### The Beat Equation
 
 The trigonometry is one line:
@@ -753,3 +755,10 @@ So not only are there no coincidences, there is at least one actively clashing p
 
 Therefore, the intervals that are consonant on this instrument are not the Western ones, and a scale built for it would not be the Western scale. Which is, of course, what gamelan tuning actually is.
 :::
+
+(check-08)=
+## Before you move on
+
+What beat rate would you expect from tones at 256 and 260 Hz?
+
+Next · [Musical Scales and Tuning Systems](ch-09-musical-scales-and-tuning-systems.md)
